@@ -1,0 +1,94 @@
+@layer components {
+  .hero {
+    min-block-size: min(52rem, 100svh);
+    padding-block: calc(var(--size-header) + var(--space-3xl)) var(--space-2xl);
+    text-align: start;
+
+    &__inner {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      gap: var(--space-l);
+      min-block-size: 34rem;
+    }
+
+    &__catch {
+      max-inline-size: 18ch;
+      font-size: var(--font-size-display);
+      letter-spacing: 0.015em;
+      line-height: 1.42;
+      text-wrap: pretty;
+    }
+
+    &__sub {
+      max-inline-size: 40rem;
+      color: var(--color-text-secondary);
+      font-size: var(--font-size-medium);
+      line-height: 1.9;
+    }
+
+    &__actions {
+      justify-content: flex-start;
+      gap: var(--space-s);
+      margin-block-start: var(--space-s);
+    }
+
+    &__scroll {
+      display: inline-flex;
+      align-items: center;
+      inline-size: fit-content;
+      min-block-size: 2.75rem;
+      margin-block-start: var(--space-l);
+      padding-inline: var(--space-xs);
+      color: var(--color-text-secondary);
+      text-decoration: none;
+    }
+
+    &__scroll-line {
+      display: block;
+      inline-size: 2.75rem;
+      block-size: 2px;
+      background-color: var(--color-brand-orange);
+      transition: inline-size var(--duration-fast) var(--easing-standard);
+    }
+
+    &__scroll:hover &__scroll-line { inline-size: 4rem; }
+  }
+
+  @media (width < 48rem) {
+    .hero {
+      min-block-size: auto;
+      padding-block: calc(var(--size-header) + var(--space-2xl)) var(--space-2xl);
+
+      &__inner {
+        min-block-size: 0;
+        gap: var(--space-m);
+      }
+
+      &__catch {
+        max-inline-size: 16ch;
+        font-size: clamp(2rem, 8vw, 3.25rem);
+      }
+
+      &__sub {
+        font-size: var(--font-size-base);
+        line-height: 1.75;
+      }
+
+      &__actions {
+        flex-wrap: wrap;
+        inline-size: 100%;
+      }
+
+      &__scroll { margin-block-start: 0; }
+    }
+  }
+
+  @media (width < 26rem) {
+    .hero__actions .button {
+      inline-size: 100%;
+      min-inline-size: 0;
+    }
+  }
+}

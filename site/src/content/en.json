@@ -1,0 +1,538 @@
+{
+  "lang": "en",
+  "langName": "English",
+  "ogLocale": "en_US",
+  "meta": {
+    "title": "Mivork | Beyond what searching can reach.",
+    "description": "Mivork turns ideas into working results with technology, from web development to infrastructure. We accept requests across 12 services, in Japanese, English and Korean."
+  },
+  "ui": {
+    "skip": "Skip to main content",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "mainNav": "Main menu",
+    "langNav": "Change language",
+    "sectionNav": "Go to section",
+    "home": "Home",
+    "backHome": "Back to the home page",
+    "noscript": "Please enable JavaScript to use the contact form."
+  },
+  "nav": {
+    "about": "About",
+    "services": "Services",
+    "services2": "Services (cont.)",
+    "services3": "Services (cont. 2)",
+    "process": "Process",
+    "operator": "Operator",
+    "contact": "Contact"
+  },
+  "hero": {
+    "label": "Introduction",
+    "catch": "Beyond what searching can reach.",
+    "sub": "From web development to infrastructure, we give your ideas shape with technology.",
+    "cta": "Contact us",
+    "ctaSub": "See our services",
+    "scroll": "Scroll down"
+  },
+  "about": {
+    "eyebrow": "About",
+    "heading": "About Mivork",
+    "lead": "Attentive support that grows with you.",
+    "body": [
+      "At Mivork, we value growing together with our clients. We do not stop at delivery. We reach out to ask, \"Is there anything you would like us to improve?\" and stay with you until the result feels right.",
+      "We especially value the \"first step\" of people who are outsourcing work for the first time, and of fellow independent business owners."
+    ],
+    "points": [
+      {
+        "title": "Support that grows with you",
+        "text": "We keep checking in after completion and think about improvements together."
+      },
+      {
+        "title": "Your first step matters",
+        "text": "You can consult us even before you know where to start."
+      },
+      {
+        "title": "Three languages",
+        "text": "We communicate in Japanese, English and Korean."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "Services",
+    "heading": "Services",
+    "lead": "We accept requests in the following 12 areas. Requests that span several areas are welcome too.",
+    "items": [
+      {
+        "id": "infrastructure",
+        "title": "Infrastructure setup support",
+        "text": "We help design and build servers, networks and cloud environments.",
+        "details": [
+          "Design and build on-premise and cloud environments",
+          "Network design and security measures",
+          "Monitoring and backup setup",
+          "Review and improvement proposals for existing infrastructure"
+        ]
+      },
+      {
+        "id": "iac",
+        "title": "IaC templates",
+        "text": "We create templates for managing infrastructure as code with tools such as Terraform and Ansible.",
+        "details": [
+          "Template creation with Terraform / Ansible",
+          "Configuration management for reproducible environments",
+          "CI/CD pipeline integration",
+          "Codification of existing infrastructure (refactoring)"
+        ]
+      },
+      {
+        "id": "web",
+        "title": "Web development",
+        "text": "We build websites, from planning and design to coding.",
+        "details": [
+          "Responsive corporate website development",
+          "Accessibility (WCAG 2.2 AA) compliance",
+          "Multilingual website implementation",
+          "Existing site redesign and renewal"
+        ]
+      },
+      {
+        "id": "documents",
+        "title": "Documentation and materials",
+        "text": "We create clear documents and materials, including manuals, design specs, proposals and slides.",
+        "details": [
+          "Operation procedures and user manuals",
+          "System design documents and architecture diagrams",
+          "Proposal and sales slides, internal reports",
+          "Revision and renewal of existing documents and materials"
+        ]
+      },
+      {
+        "id": "ai",
+        "title": "AI adoption support",
+        "text": "We help you choose, set up and settle into AI tools for your work.",
+        "details": [
+          "Selection and deployment of AI tools for your workflow",
+          "Prompt design and operational guidelines",
+          "In-house AI training sessions",
+          "Post-deployment follow-up and improvements"
+        ]
+      },
+      {
+        "id": "translation",
+        "title": "Translation and localization",
+        "text": "We translate documents and websites, and build multilingual systems.",
+        "details": [
+          "Translation in Japanese, English and Korean",
+          "Website internationalization (i18n) implementation",
+          "Quality checks for translated content",
+          "Ongoing translation workflow setup"
+        ]
+      },
+      {
+        "id": "data",
+        "title": "Data analysis",
+        "text": "We organize and aggregate your data into a form you can use for decisions.",
+        "details": [
+          "Data aggregation and visualization reports",
+          "Spreadsheet and CSV cleanup and processing",
+          "Automated periodic report generation",
+          "Improvement proposals based on analysis results"
+        ]
+      },
+      {
+        "id": "content",
+        "title": "Content production",
+        "text": "We create and manage various content including images, videos and articles.",
+        "details": [
+          "Web banners, social media graphics and intro videos",
+          "Technical blog and knowledge-base articles",
+          "Diagrams and infographics",
+          "Media site planning, operations and SEO"
+        ]
+      },
+      {
+        "id": "education",
+        "title": "Education and training",
+        "text": "We offer learning opportunities in IT and AI, from the basics to practice.",
+        "details": [
+          "IT and AI training program design",
+          "Hands-on practical workshops",
+          "Training materials and courseware creation",
+          "Curriculum tailored to participant skill levels"
+        ]
+      },
+      {
+        "id": "automation",
+        "title": "Workflow automation",
+        "text": "We automate repetitive tasks with scripts and tools.",
+        "details": [
+          "Scripting of routine tasks",
+          "Data entry and transcription automation",
+          "Automated notifications and report delivery",
+          "Efficiency gains through integration with existing tools"
+        ]
+      },
+      {
+        "id": "support",
+        "title": "Support outsourcing",
+        "text": "We handle support work such as responding to inquiries on your behalf.",
+        "details": [
+          "Email inquiry response on your behalf",
+          "FAQ development and maintenance",
+          "Response history management and reporting",
+          "Multilingual support handling"
+        ]
+      },
+      {
+        "id": "products",
+        "title": "Our own services",
+        "text": "We provide original services planned and developed by Mivork.",
+        "details": [
+          "Planning and development of business support tools",
+          "Web application delivery",
+          "Continuous improvement and updates",
+          "User feedback handling"
+        ]
+      }
+    ],
+    "heading2": "Services (cont.)",
+    "lead2": "We also offer the following services.",
+    "heading3": "Services (cont. 2)",
+    "lead3": "We also accept requests in these additional areas."
+  },
+  "process": {
+    "eyebrow": "Process",
+    "heading": "How we work",
+    "steps": [
+      {
+        "title": "Contact",
+        "text": "Send us your request through the form. A confirmation email is sent to you automatically."
+      },
+      {
+        "title": "Consultation",
+        "text": "The operator personally reviews the details of your request, the quote and the contract."
+      },
+      {
+        "title": "Production",
+        "text": "We carry out the work with the support of AI."
+      },
+      {
+        "title": "Review and revision",
+        "text": "We ask you, \"Is there anything you would like us to improve?\" and adjust until you are satisfied."
+      }
+    ],
+    "aiHeading": "About AI support",
+    "aiText": "Mivork uses AI for drafting replies, translation and part of the work. Every reply is checked by the operator before it is sent.",
+    "replyLabel": "Reply time",
+    "replyValue": "Within 3 days (Japan Standard Time)",
+    "note": "Mivork is run by one person, so you may need to wait when requests overlap."
+  },
+  "operator": {
+    "eyebrow": "Operator",
+    "heading": "Operator",
+    "nameLabel": "Pen name",
+    "name": "Mivork",
+    "fieldsLabel": "Technical fields",
+    "fields": [
+      "Infrastructure",
+      "Cloud",
+      "IaC",
+      "Web development",
+      "AI",
+      "Automation"
+    ],
+    "educationLabel": "Education",
+    "education": [
+      "Specialized in Web at a vocational college (2-year program)",
+      "Completed an art course in high school"
+    ],
+    "activitiesLabel": "Activities",
+    "activities": [
+      "Community kitchen volunteer for children",
+      "Neighborhood cleanup volunteer",
+      "Agricultural work"
+    ],
+    "artLabel": "Art and crafts",
+    "art": [
+      "Oil and watercolor painting",
+      "Poster design (analog and digital)",
+      "Craftwork (glass and ceramics)"
+    ],
+    "thoughtsLabel": "What I believe",
+    "thoughts": [
+      "Today, searching tells you a great deal. Even so, some things do not take shape through searching alone.",
+      "Mivork wants to build what lies beyond that, things that actually work, together with you."
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "heading": "Contact",
+    "lead": "Please send your requests and questions through this form.",
+    "required": "Required",
+    "optional": "Optional",
+    "fields": {
+      "name": "Name",
+      "email": "Email address",
+      "company": "Company or organization",
+      "category": "Type of request",
+      "categoryPlaceholder": "Please choose",
+      "categoryOther": "Other, or not decided yet",
+      "message": "Message",
+      "messageHint": "Up to 5,000 characters.",
+      "consent": "I agree to the privacy policy",
+      "consentLink": "Read the privacy policy",
+      "honeypot": "Leave this field empty"
+    },
+    "submit": "Send",
+    "sending": "Sending",
+    "errorSummary": "There is a problem",
+    "errors": {
+      "name": "Enter your name",
+      "email": "Enter an email address in the correct format, like name@example.com",
+      "category": "Choose the type of request",
+      "message": "Enter your message",
+      "messageLong": "Your message must be 5,000 characters or fewer",
+      "consent": "You need to agree to the privacy policy",
+      "turnstile": "The security check has not finished. Please wait a moment and try again",
+      "network": "We could not send your message. Check your connection and try again",
+      "server": "We could not send your message. Please try again later"
+    },
+    "successHeading": "Message sent",
+    "successText": "We have sent you a confirmation email. If you cannot find it, please check your spam folder.",
+    "successId": "Reference number",
+    "replyNote": "We usually reply within 3 days (Japan Standard Time)."
+  },
+  "footer": {
+    "privacy": "Privacy policy",
+    "terms": "Terms of use",
+    "tokushoho": "Legal notice (Specified Commercial Transactions Act)",
+    "copyright": "© 2026 Mivork"
+  },
+  "legal": {
+    "updatedLabel": "Established",
+    "privacy": {
+      "title": "Privacy policy",
+      "intro": "This English version is a reference translation. If there is any difference, the Japanese version prevails. Mivork (\"we\") sets out this privacy policy to handle your personal information properly.",
+      "sections": [
+        {
+          "heading": "1. Business operator",
+          "body": [
+            "Trade name: Mivork",
+            "The operator's name and address will be provided without delay upon request."
+          ]
+        },
+        {
+          "heading": "2. Information we collect",
+          "body": [
+            "We collect the following information."
+          ],
+          "list": [
+            "Your name, email address, company or organization (optional), type of request and message entered in the contact form",
+            "The content of later email exchanges",
+            "Information needed for checks that prevent abusive submissions (IP addresses and similar data are processed by Cloudflare for Cloudflare Turnstile)"
+          ]
+        },
+        {
+          "heading": "3. Purposes of use",
+          "list": [
+            "Replying to your inquiry and contacting you afterwards",
+            "Reviewing requests, preparing quotes, contracting and carrying out work",
+            "Preventing abusive submissions and nuisance"
+          ]
+        },
+        {
+          "heading": "4. Use of AI and external services",
+          "body": [
+            "To draft replies, translate, keep records and notify the operator, we use the following external services and send the content of your inquiry to them. Every reply to you is checked by the operator before it is sent."
+          ],
+          "list": [
+            "Google LLC (United States): Gmail, Google Sheets, Google Apps Script, Google Translate, Gemini API",
+            "Cloudflare, Inc. (United States): website delivery, form relay, Cloudflare Turnstile",
+            "LY Corporation (Japan): notifications to the operator (LINE Messaging API)"
+          ],
+          "after": [
+            "Under the Gemini API terms, the content sent may be used by Google to improve its products."
+          ]
+        },
+        {
+          "heading": "5. Transfer to third parties in foreign countries",
+          "body": [
+            "As described above, the content of your inquiry is processed and stored on servers of businesses in the United States. Information on personal data protection systems in the United States is available on the website of Japan's Personal Information Protection Commission. You give consent to this policy when you submit the contact form."
+          ]
+        },
+        {
+          "heading": "6. Provision to third parties",
+          "body": [
+            "Except where required by law and for the external services in section 4, we do not provide personal information to third parties without your consent."
+          ]
+        },
+        {
+          "heading": "7. Retention period",
+          "body": [
+            "We keep the content of inquiries for 3 years from the last exchange and then delete it. Documents that the law requires us to keep, such as contracts, are kept for the required period."
+          ]
+        },
+        {
+          "heading": "8. Security",
+          "body": [
+            "We limit access to accounts that handle personal information to the operator and take measures to prevent unauthorized access and leaks."
+          ]
+        },
+        {
+          "heading": "9. Requests for disclosure and other rights",
+          "body": [
+            "To request notification of the purposes of use, disclosure, correction, addition, deletion, suspension of use or suspension of provision to third parties of your personal data, please contact us through the contact form. We will respond after confirming your identity."
+          ]
+        },
+        {
+          "heading": "10. Cookies and similar technologies",
+          "body": [
+            "This site does not use analytics tools. It uses your browser's local storage to remember your language choice. Cloudflare Turnstile may use cookies and similar technologies to prevent abusive submissions."
+          ]
+        },
+        {
+          "heading": "11. For people living outside Japan",
+          "body": [
+            "This policy is based on the laws of Japan. The English and Korean versions are reference translations. If there is any difference, the Japanese version prevails."
+          ]
+        },
+        {
+          "heading": "12. Changes",
+          "body": [
+            "We may revise this policy as needed and will publish the revised policy on this page."
+          ]
+        },
+        {
+          "heading": "13. Contact",
+          "body": [
+            "For questions about how we handle personal information, please use the contact form."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms of use",
+      "intro": "This English version is a reference translation. If there is any difference, the Japanese version prevails. These terms of use (\"Terms\") set out the conditions for using the website (\"Site\") run by Mivork (\"we\").",
+      "sections": [
+        {
+          "heading": "Article 1. Scope",
+          "body": [
+            "These Terms apply to everyone who uses the Site."
+          ]
+        },
+        {
+          "heading": "Article 2. Requests and contracts",
+          "body": [
+            "The Site is a point of contact for requests and consultations. Sending an inquiry does not create a contract. The scope of work, fees, deadlines and other conditions are set out in a separate contract. If a separate contract differs from these Terms, the separate contract prevails."
+          ]
+        },
+        {
+          "heading": "Article 3. Use of AI",
+          "body": [
+            "We use AI for drafting replies, translation and part of the work. Every reply is checked by the operator before it is sent."
+          ]
+        },
+        {
+          "heading": "Article 4. Replies",
+          "body": [
+            "We usually reply to inquiries within 3 days (Japan Standard Time). Because the Site is run by one person, you may need to wait when requests overlap."
+          ]
+        },
+        {
+          "heading": "Article 5. Prohibited conduct",
+          "body": [
+            "When using the Site, the following conduct is prohibited."
+          ],
+          "list": [
+            "Conduct that violates laws or public order and morals",
+            "Sending false information",
+            "Impersonating another person",
+            "Conduct that disrupts the operation of the Site, such as mass submissions",
+            "Unauthorized access to the Site's servers or network",
+            "Any other conduct we consider inappropriate"
+          ]
+        },
+        {
+          "heading": "Article 6. Intellectual property",
+          "body": [
+            "Rights to the text, logo, images and other content of the Site belong to us or their rightful owners. Reproduction without permission is prohibited."
+          ]
+        },
+        {
+          "heading": "Article 7. Disclaimer",
+          "body": [
+            "We try to keep the information on the Site accurate but do not guarantee it. We are not liable for damages arising from use of the Site, except in cases of our intent or gross negligence."
+          ]
+        },
+        {
+          "heading": "Article 8. Changes to these Terms",
+          "body": [
+            "We may change these Terms as needed. Changed Terms take effect when they are posted on the Site."
+          ]
+        },
+        {
+          "heading": "Article 9. Language",
+          "body": [
+            "The Japanese version of these Terms is the authoritative text. The English and Korean versions are reference translations. If there is any difference, the Japanese version prevails."
+          ]
+        },
+        {
+          "heading": "Article 10. Governing law and jurisdiction",
+          "body": [
+            "These Terms are governed by the laws of Japan. Any dispute relating to the Site is subject to the exclusive jurisdiction, in the first instance, of the district court with jurisdiction over the operator's address."
+          ]
+        }
+      ]
+    },
+    "tokushoho": {
+      "title": "Legal notice (Specified Commercial Transactions Act)",
+      "intro": "This English version is a reference translation. If there is any difference, the Japanese version prevails.",
+      "rows": [
+        [
+          "Seller",
+          "Mivork (trade name)"
+        ],
+        [
+          "Person responsible",
+          "Provided without delay upon request"
+        ],
+        [
+          "Address",
+          "Provided without delay upon request"
+        ],
+        [
+          "Phone number",
+          "Provided without delay upon request"
+        ],
+        [
+          "Email address",
+          "Provided without delay upon request. Please contact us through the contact form"
+        ],
+        [
+          "Price",
+          "Quoted individually according to your request"
+        ],
+        [
+          "Other charges",
+          "Bank transfer fees and similar costs may be borne by the customer. Details are given in each quote"
+        ],
+        [
+          "Payment method and timing",
+          "Set out in each contract"
+        ],
+        [
+          "Time of service",
+          "Set out in each contract"
+        ],
+        [
+          "Cancellation",
+          "Due to the nature of the services, cancellation after work has started follows the terms of each contract"
+        ]
+      ]
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you are looking for may have been moved or deleted."
+  }
+}

@@ -1,0 +1,54 @@
+// 全画面スクロールのときだけ右端に出る、セクション移動の番号付き矩形
+@layer components {
+  .section-dots {
+    position: fixed;
+    inset-block-start: 50%;
+    inset-inline-end: var(--space-l);
+    z-index: var(--z-dots);
+    transform: translateY(-50%);
+
+    &__list {
+      display: grid;
+      gap: var(--space-3xs);
+    }
+
+    &__link {
+      display: grid;
+      place-items: center;
+      inline-size: 1.75rem;
+      block-size: 1.25rem;
+      border: var(--border-width-thin) solid var(--color-brand-blue);
+      border-radius: var(--radius-small);
+      background-color: var(--color-bg-base);
+      text-decoration: none;
+      transition:
+        background-color var(--duration-fast) var(--easing-standard),
+        border-color var(--duration-fast) var(--easing-standard);
+
+      &:hover {
+        border-color: var(--color-brand-orange);
+      }
+
+      &:focus-visible {
+        outline: var(--focus-ring-width) solid var(--color-focus-ring);
+        outline-offset: 2px;
+      }
+
+      &[aria-current='true'] {
+        background-color: var(--color-brand-orange);
+        border-color: var(--color-brand-orange);
+
+        .section-dots__number {
+          color: var(--color-text-on-brand);
+        }
+      }
+    }
+
+    &__number {
+      font-size: 0.625rem;
+      font-weight: var(--font-weight-bold);
+      line-height: 1;
+      color: var(--color-text-secondary);
+    }
+  }
+}

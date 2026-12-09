@@ -1,0 +1,2 @@
+// カスケードの順序を最初に宣言する（後のレイヤーほど優先される）
+@layer reset, tokens, base, layout, components, utilities;

@@ -1,0 +1,113 @@
+@layer components {
+  .process__steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--space-3xl)), 1fr));
+    gap: var(--space-m);
+    counter-reset: none;
+  }
+
+  .process-step {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: start;
+    gap: var(--space-m);
+    padding: var(--space-l);
+    border: var(--border-width-thin) solid var(--color-border-default);
+    border-block-start: var(--border-width-thick) solid var(--color-brand-blue);
+    border-radius: var(--radius-small);
+    background-color: var(--color-bg-raised);
+
+    &__number {
+      display: grid;
+      place-items: center;
+      inline-size: var(--space-xl);
+      block-size: var(--space-xl);
+      border-radius: var(--radius-small);
+      background-color: var(--color-brand-blue);
+      color: var(--color-text-on-brand);
+      font-family: var(--font-family-mono);
+      font-size: var(--font-size-small);
+      font-weight: var(--font-weight-bold);
+      line-height: var(--line-height-tight);
+    }
+
+    &__icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      vertical-align: middle;
+      margin-inline-end: var(--space-2xs);
+      color: var(--color-brand-blue);
+
+      svg {
+        inline-size: 1.25rem;
+        block-size: 1.25rem;
+      }
+    }
+
+    &__body {
+      display: grid;
+      gap: var(--space-2xs);
+    }
+
+    &__title {
+      color: var(--color-text-primary);
+      font-size: var(--font-size-medium);
+      font-weight: var(--font-weight-bold);
+      line-height: var(--line-height-tight);
+    }
+
+    &__text {
+      color: var(--color-text-secondary);
+      font-size: var(--font-size-small);
+      line-height: var(--line-height-base);
+    }
+  }
+
+  .process__info {
+    --grid-min: var(--size-prose);
+    padding-block-start: var(--space-s);
+  }
+
+  @media (width < 42rem) {
+    .process__steps {
+      grid-template-columns: 1fr;
+    }
+
+    .process-step {
+      gap: var(--space-s);
+      padding: var(--space-m);
+    }
+  }
+
+  .is-fullpage {
+    .process__steps {
+      gap: var(--space-s);
+    }
+
+    .process-step {
+      gap: var(--space-s);
+      padding: var(--space-s);
+    }
+
+    .process-step__icon svg {
+      inline-size: 1rem;
+      block-size: 1rem;
+    }
+
+    .process-step__text {
+      font-size: 0.8125rem;
+      line-height: 1.6;
+    }
+
+    .process__info {
+      --grid-space: var(--space-s);
+      padding-block-start: var(--space-2xs);
+    }
+
+    .notice {
+      padding: var(--space-s);
+      font-size: var(--font-size-small);
+    }
+  }
+}

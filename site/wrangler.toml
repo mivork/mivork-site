@@ -1,0 +1,10 @@
+# Cloudflare Pages の設定（Gitを使わない直接アップロード用）
+# プロジェクト名は Cloudflare 上で作るプロジェクト名と同じにする
+name = "mivork"
+# Pages Functions の実行環境の日付。新しい機能を使うときだけ更新する
+compatibility_date = "2026-12-01"
+# ビルド結果（npm run build で作られるフォルダ）
+pages_build_output_dir = "./dist"
+
+# 秘密の値（TURNSTILE_SECRET_KEY など）はここに書かず、
+# Cloudflare のダッシュボードか `npx wrangler pages secret put` で登録する

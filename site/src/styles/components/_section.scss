@@ -1,0 +1,107 @@
+@layer components {
+  .section {
+    position: relative;
+    display: grid;
+    align-items: center;
+    padding-block: calc(var(--size-header) + var(--space-xl)) var(--space-2xl);
+    padding-inline: var(--space-l);
+    color: var(--color-text-primary);
+
+    &__inner {
+      inline-size: 100%;
+      max-inline-size: var(--size-content);
+      margin-inline: auto;
+    }
+
+    &__eyebrow {
+      color: var(--color-brand-orange-text);
+      font-family: var(--font-family-mono);
+      font-size: var(--font-size-small);
+      font-weight: var(--font-weight-bold);
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    &__heading {
+      font-size: var(--font-size-xlarge);
+      font-weight: var(--font-weight-bold);
+      line-height: var(--line-height-tight);
+    }
+
+    &__lead {
+      max-inline-size: var(--size-prose);
+      color: var(--color-text-secondary);
+      font-size: var(--font-size-large);
+      font-weight: var(--font-weight-bold);
+      line-height: var(--line-height-tight);
+
+      &--small {
+        font-size: var(--font-size-medium);
+        font-weight: var(--font-weight-regular);
+        line-height: var(--line-height-base);
+      }
+    }
+
+    &:nth-of-type(even) {
+      background-color: var(--color-bg-subtle);
+      border-block: var(--border-width-thin) solid var(--color-border-default);
+    }
+  }
+
+  .section__eyebrow + .section__heading {
+    margin-block-start: calc(var(--space-s) * -1);
+  }
+
+  .bg-canvas {
+    position: fixed;
+    inset: 0;
+    z-index: var(--z-background);
+    inline-size: 100%;
+    block-size: 100%;
+    opacity: 0.35;
+    pointer-events: none;
+  }
+
+  .is-fullpage {
+    overflow: hidden;
+
+    .main--home .section {
+      block-size: 100dvh;
+      padding-block: var(--size-header) 0;
+    }
+
+    .main--home .section__inner {
+      max-block-size: calc(100dvh - var(--size-header));
+      padding-block: var(--space-s) var(--space-2xs);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      scrollbar-width: thin;
+    }
+
+    .main--home .section__heading {
+      font-size: clamp(1.375rem, 1.1rem + 1vw, 1.875rem);
+    }
+
+    .main--home .section__lead {
+      font-size: clamp(1.125rem, 1rem + 0.5vw, 1.375rem);
+    }
+
+    .main--home .section__lead--small {
+      font-size: var(--font-size-base);
+    }
+
+    .main--home .stack {
+      --stack-space: var(--space-s);
+    }
+  }
+
+  @media (width < 30rem) {
+    .section {
+      padding-inline: var(--space-m);
+    }
+  }
+
+  .js.has-motion [data-reveal] {
+    opacity: 0;
+  }
+}

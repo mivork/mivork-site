@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://mivork.pages.dev/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mivork.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mivork.pages.dev/en/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mivork.pages.dev/ko/"/>
+  </url>
+  <url>
+    <loc>https://mivork.pages.dev/en/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mivork.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mivork.pages.dev/en/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mivork.pages.dev/ko/"/>
+  </url>
+  <url>
+    <loc>https://mivork.pages.dev/ko/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mivork.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mivork.pages.dev/en/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mivork.pages.dev/ko/"/>
+  </url>
+  <url>
+    <loc>https://mivork.pages.dev/privacy/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mivork.pages.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mivork.pages.dev/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mivork.pages.dev/ko/privacy/"/>
+  </url>
+  <url>
+    <loc>https://mivork.pages.dev/en/privacy/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mivork.pages.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mivork.pages.dev/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mivork.pages.dev/ko/privacy/"/>
+  </url>
+  <url>
+    <loc>https://mivork.pages.dev/ko/privacy/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mivork.pages.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mivork.pages.dev/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mivork.pages.dev/ko/privacy/"/>
+  </url>
+  <url>
+    <loc>https://mivork.pages.dev/terms/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mivork.pages.dev/terms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mivork.pages.dev/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mivork.pages.dev/ko/terms/"/>
+  </url>
+  <url>
+    <loc>https://mivork.pages.dev/en/terms/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mivork.pages.dev/terms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mivork.pages.dev/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mivork.pages.dev/ko/terms/"/>
+  </url>
+  <url>
+    <loc>https://mivork.pages.dev/ko/terms/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mivork.pages.dev/terms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mivork.pages.dev/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mivork.pages.dev/ko/terms/"/>
+  </url>
+  <url>
+    <loc>https://mivork.pages.dev/tokushoho/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mivork.pages.dev/tokushoho/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mivork.pages.dev/en/tokushoho/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mivork.pages.dev/ko/tokushoho/"/>
+  </url>
+  <url>
+    <loc>https://mivork.pages.dev/en/tokushoho/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mivork.pages.dev/tokushoho/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mivork.pages.dev/en/tokushoho/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mivork.pages.dev/ko/tokushoho/"/>
+  </url>
+  <url>
+    <loc>https://mivork.pages.dev/ko/tokushoho/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mivork.pages.dev/tokushoho/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mivork.pages.dev/en/tokushoho/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mivork.pages.dev/ko/tokushoho/"/>
+  </url>
+</urlset>

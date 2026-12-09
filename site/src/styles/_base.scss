@@ -1,0 +1,49 @@
+@layer base {
+  html {
+    scroll-padding-block-start: var(--size-header);
+    background-color: var(--color-bg-base);
+  }
+
+  body {
+    color: var(--color-text-primary);
+    font-family: var(--font-family-base);
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-base);
+    font-feature-settings: 'palt' 0;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    line-height: var(--line-height-tight);
+    font-weight: var(--font-weight-bold);
+  }
+
+  a {
+    color: var(--color-brand-blue);
+    text-decoration-thickness: var(--border-width-thin);
+    text-underline-offset: 0.2em;
+
+    &:hover {
+      text-decoration-thickness: var(--border-width-thick);
+    }
+  }
+
+  // outline は消さず、キーボード操作時だけ太い枠を出す
+  :focus-visible {
+    outline: var(--focus-ring-width) solid var(--color-focus-ring);
+    outline-offset: var(--border-width-thick);
+  }
+
+  ::selection {
+    background-color: var(--color-brand-orange);
+    color: #1a1f29;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html:not(.is-fullpage) {
+      scroll-behavior: smooth;
+    }
+  }
+}
