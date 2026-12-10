@@ -27,6 +27,11 @@ export interface ServiceItem extends TitledText {
   details?: string[];
 }
 
+/** 進め方の1ステップ。details は詳細の箇条書き（任意） */
+export interface ProcessStep extends TitledText {
+  details?: string[];
+}
+
 /** src/content/*.json の形。3言語で同じ形を保つ */
 export interface Content {
   lang: Lang;
@@ -41,7 +46,7 @@ export interface Content {
   process: {
     eyebrow: string;
     heading: string;
-    steps: TitledText[];
+    steps: ProcessStep[];
     aiHeading: string;
     aiText: string;
     replyLabel: string;

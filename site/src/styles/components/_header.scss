@@ -170,7 +170,7 @@
       overflow-y: auto;
       border-block-end: var(--border-width-thin) solid var(--color-border-default);
       background-color: var(--color-bg-base);
-      box-shadow: 0 0.75rem 1.5rem rgb(0 0 0 / 12%);
+      box-shadow: 0 0.75rem 1.5rem light-dark(rgb(0 0 0 / 12%), rgb(0 0 0 / 40%));
     }
 
     .js .site-header__menu:not(.is-open) { display: none; }

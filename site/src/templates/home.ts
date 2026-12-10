@@ -140,6 +140,7 @@ const processSection = (ctx: RenderContext): string => {
           <div class="process-step__body">
             <h3 class="process-step__title">${PROCESS_ICONS[i] ? `<span class="process-step__icon">${PROCESS_ICONS[i]}</span>` : ''}${h(step.title)}</h3>
             <p class="process-step__text">${h(step.text)}</p>
+            ${step.details?.length ? `<ul class="process-step__details" role="list">${join(step.details.map((detail) => `<li>${h(detail)}</li>`), '')}</ul>` : ''}
           </div>
         </li>`,
   );
@@ -176,8 +177,8 @@ const operator = (ctx: RenderContext): string => {
   return `<section class="section operator" id="operator" data-section aria-labelledby="operator-title" data-section-label="${h(ctx.content.nav.operator)}">
     <div class="section__inner stack">
       ${sectionHeading('operator', c.eyebrow, c.heading)}
-      <div class="operator__layout" data-reveal>
-        <div class="operator__card">
+      <div class="operator__grid">
+        <div class="operator__card" data-reveal>
           <dl class="operator__list">
             <div class="operator__row">
               <dt>${OPERATOR_ICONS.name ?? ''}${h(c.nameLabel)}</dt>
@@ -191,6 +192,10 @@ const operator = (ctx: RenderContext): string => {
               <dt>${OPERATOR_ICONS.education ?? ''}${h(c.educationLabel)}</dt>
               <dd><ul class="operator__plain-list" role="list">${join(education, '')}</ul></dd>
             </div>
+          </dl>
+        </div>
+        <div class="operator__card" data-reveal>
+          <dl class="operator__list">
             <div class="operator__row">
               <dt>${OPERATOR_ICONS.activities ?? ''}${h(c.activitiesLabel)}</dt>
               <dd><ul class="operator__plain-list" role="list">${join(activities, '')}</ul></dd>
@@ -199,6 +204,10 @@ const operator = (ctx: RenderContext): string => {
               <dt>${OPERATOR_ICONS.art ?? ''}${h(c.artLabel)}</dt>
               <dd><ul class="operator__plain-list" role="list">${join(art, '')}</ul></dd>
             </div>
+          </dl>
+        </div>
+        <div class="operator__card" data-reveal>
+          <dl class="operator__list">
             <div class="operator__row">
               <dt>${OPERATOR_ICONS.thoughts ?? ''}${h(c.thoughtsLabel)}</dt>
               <dd class="stack stack--small">${join(thoughts, '')}</dd>

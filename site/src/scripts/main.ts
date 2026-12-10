@@ -26,4 +26,3 @@ if ('requestIdleCallback' in window) {
   setTimeout(() => void startBackground(), 300);
 }
 
-import './character.ts';

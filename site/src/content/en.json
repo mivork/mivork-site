@@ -206,19 +206,39 @@
     "steps": [
       {
         "title": "Contact",
-        "text": "Send us your request through the form. A confirmation email is sent to you automatically."
+        "text": "Send us your request through the form. A confirmation email is sent to you automatically.",
+        "details": [
+          "Fill in the form with your request and preferences",
+          "Receive an automatic confirmation email after submission",
+          "We review your inquiry and get back to you"
+        ]
       },
       {
         "title": "Consultation",
-        "text": "The operator personally reviews the details of your request, the quote and the contract."
+        "text": "The operator personally reviews the details of your request, the quote and the contract.",
+        "details": [
+          "Detailed discussion of your request",
+          "Proposal of scope, timeline, and estimate",
+          "Alignment and agreement on contract terms"
+        ]
       },
       {
         "title": "Production",
-        "text": "We carry out the work with the support of AI."
+        "text": "We carry out the work with the support of AI.",
+        "details": [
+          "Efficient work leveraging AI tools",
+          "Progress updates and interim reviews",
+          "Direction adjustments as needed"
+        ]
       },
       {
         "title": "Review and revision",
-        "text": "We ask you, \"Is there anything you would like us to improve?\" and adjust until you are satisfied."
+        "text": "We ask you, \"Is there anything you would like us to improve?\" and adjust until you are satisfied.",
+        "details": [
+          "Review the deliverables and share feedback",
+          "Revisions and adjustments per your requests",
+          "Final confirmation and delivery"
+        ]
       }
     ],
     "aiHeading": "About AI support",

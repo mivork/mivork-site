@@ -38,7 +38,7 @@
 
   ::selection {
     background-color: var(--color-brand-orange);
-    color: #1a1f29;
+    color: light-dark(#1a1f29, #111820);
   }
 
   @media (prefers-reduced-motion: no-preference) {
