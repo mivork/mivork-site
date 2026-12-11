@@ -37,23 +37,23 @@
   "about": {
     "eyebrow": "About",
     "heading": "About Mivork",
-    "lead": "Attentive support that grows with you.",
+    "lead": "Turning ideas into working form.",
     "body": [
-      "At Mivork, we value growing together with our clients. We do not stop at delivery. We reach out to ask, \"Is there anything you would like us to improve?\" and stay with you until the result feels right.",
-      "We especially value the \"first step\" of people who are outsourcing work for the first time, and of fellow independent business owners."
+      "Mivork is an independent business covering web development, infrastructure, and business automation. We listen carefully to the background and purpose of each request and propose what is needed, in the form it is needed.",
+      "Support continues after delivery, including operation and improvement. For clients outsourcing work for the first time, we explain the process and cost outlook in plain terms."
     ],
     "points": [
       {
-        "title": "Support that grows with you",
-        "text": "We keep checking in after completion and think about improvements together."
+        "title": "Careful consultation",
+        "text": "We clarify the purpose, challenges, scope, and process."
       },
       {
-        "title": "Your first step matters",
-        "text": "You can consult us even before you know where to start."
+        "title": "Support after delivery",
+        "text": "Ongoing help with operation and improvement."
       },
       {
-        "title": "Three languages",
-        "text": "We communicate in Japanese, English and Korean."
+        "title": "Broad technical coverage",
+        "text": "Web, infrastructure, cloud, and automation in one place."
       }
     ]
   },
