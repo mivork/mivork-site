@@ -245,3 +245,9 @@
     border-block-end: var(--border-width-thin) solid var(--color-border-default);
   }
 }
+
+@layer components {
+  .operator__social-item:last-child {
+    border-block-end: 0;
+  }
+}
