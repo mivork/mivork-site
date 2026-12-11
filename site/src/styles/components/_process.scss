@@ -308,3 +308,12 @@
     }
   }
 }
+
+@layer components {
+  @media (width >= 42rem) {
+    .process__steps::before {
+      inset-block-start: 1.875rem;
+      inset-inline: 1.25rem calc((100% - 3 * var(--space-m)) / 8);
+    }
+  }
+}
