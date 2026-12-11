@@ -335,3 +335,53 @@
     letter-spacing: 0.08em;
   }
 }
+
+@layer components {
+  .process-step {
+    gap: var(--space-s);
+    padding-block-start: var(--space-m);
+
+    &::before {
+      content: '';
+      position: absolute;
+      inset-block-start: 0;
+      inset-inline-start: 0;
+      inline-size: 2.5rem;
+      border-block-start: 0.1875rem solid var(--color-brand-orange);
+    }
+
+    &__number {
+      color: var(--color-brand-orange-text);
+      font-family: var(--font-family-mono);
+      font-size: 1.75rem;
+      font-weight: var(--font-weight-bold);
+      line-height: 1;
+      letter-spacing: 0.04em;
+    }
+
+    &__body {
+      margin-block-start: var(--space-2xs);
+      gap: var(--space-s);
+    }
+
+    &__title {
+      font-size: var(--font-size-large);
+    }
+
+    &__details {
+      padding-block-start: var(--space-s);
+      border-block-start: var(--border-width-thin) solid var(--color-border-default);
+      gap: var(--space-2xs);
+    }
+  }
+
+  @media (width < 42rem) {
+    .process-step {
+      padding-block-start: var(--space-s);
+
+      &::before {
+        inline-size: 2rem;
+      }
+    }
+  }
+}
