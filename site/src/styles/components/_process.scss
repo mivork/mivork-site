@@ -290,3 +290,21 @@
     }
   }
 }
+
+@layer components {
+  .process__steps::before {
+    inset-block-start: 1.25rem;
+  }
+
+  .process-step__number {
+    inline-size: 2.5rem;
+    block-size: 2.5rem;
+  }
+
+  @media (width < 42rem) {
+    .process__steps::before {
+      inset-block-start: 0;
+      inset-inline-start: 1.25rem;
+    }
+  }
+}
