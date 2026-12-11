@@ -188,3 +188,37 @@
     border-inline-end: 1.5px solid currentColor;
   }
 }
+
+@layer components {
+  .operator__grid {
+    align-items: stretch;
+  }
+
+  .operator__card {
+    block-size: 100%;
+  }
+
+  .operator__list {
+    block-size: 100%;
+    grid-template-rows: repeat(4, 1fr);
+  }
+
+  .operator__row:has(.operator__social-list) {
+    grid-row: span 4;
+    padding-block: 0;
+    border-block-end: 0;
+  }
+
+  .operator__social-list {
+    block-size: 100%;
+    grid-template-rows: repeat(4, 1fr);
+  }
+
+  .operator__social-item {
+    display: grid;
+  }
+
+  .operator__social-link {
+    align-content: center;
+  }
+}

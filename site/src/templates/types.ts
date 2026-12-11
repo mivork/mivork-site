@@ -62,10 +62,14 @@ export interface Content {
     fields: string[];
     educationLabel: string;
     education: string[];
+    formLabel: string;
+    form: string;
     activitiesLabel: string;
     activities: string[];
+    communityLabel: string;
     artLabel: string;
     art: string[];
+    craftLabel: string;
     socialLabel: string;
     socialLinks: { label: string; username: string; url: string }[];
   };

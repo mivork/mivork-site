@@ -171,8 +171,10 @@ const operator = (ctx: RenderContext): string => {
   const c = ctx.content.operator;
   const fields = c.fields.map((field) => `<li class="tag">${h(field)}</li>`);
   const education = c.education.map((item) => `<li>${h(item)}</li>`);
-  const activities = c.activities.map((item) => `<li>${h(item)}</li>`);
-  const art = c.art.map((item) => `<li>${h(item)}</li>`);
+  const activities = c.activities.slice(0, 1).map((item) => `<li>${h(item)}</li>`);
+  const community = c.activities.slice(1).map((item) => `<li>${h(item)}</li>`);
+  const art = c.art.slice(0, 2).map((item) => `<li>${h(item)}</li>`);
+  const craft = c.art.slice(2).map((item) => `<li>${h(item)}</li>`);
   const socialLinks = c.socialLinks.map((social) => `<li class="operator__social-item"><a class="operator__social-link" href="${h(social.url)}" target="_blank" rel="noopener noreferrer"><span class="operator__social-name">${h(social.label)}</span><span class="operator__social-username">${h(social.username)}</span><span class="operator__social-arrow" aria-hidden="true"></span></a></li>`);
   return `<section class="section operator" id="operator" data-section aria-labelledby="operator-title" data-section-label="${h(ctx.content.nav.operator)}">
     <div class="section__inner stack">
@@ -192,6 +194,10 @@ const operator = (ctx: RenderContext): string => {
               <dt>${OPERATOR_ICONS.education ?? ''}${h(c.educationLabel)}</dt>
               <dd><ul class="operator__plain-list" role="list">${join(education, '')}</ul></dd>
             </div>
+            <div class="operator__row">
+              <dt>${OPERATOR_ICONS.fields ?? ''}${h(c.formLabel)}</dt>
+              <dd>${h(c.form)}</dd>
+            </div>
           </dl>
         </div>
         <div class="operator__card" data-reveal>
@@ -201,8 +207,16 @@ const operator = (ctx: RenderContext): string => {
               <dd><ul class="operator__plain-list" role="list">${join(activities, '')}</ul></dd>
             </div>
             <div class="operator__row">
+              <dt>${OPERATOR_ICONS.activities ?? ''}${h(c.communityLabel)}</dt>
+              <dd><ul class="operator__plain-list" role="list">${join(community, '')}</ul></dd>
+            </div>
+            <div class="operator__row">
               <dt>${OPERATOR_ICONS.art ?? ''}${h(c.artLabel)}</dt>
               <dd><ul class="operator__plain-list" role="list">${join(art, '')}</ul></dd>
+            </div>
+            <div class="operator__row">
+              <dt>${OPERATOR_ICONS.art ?? ''}${h(c.craftLabel)}</dt>
+              <dd><ul class="operator__plain-list" role="list">${join(craft, '')}</ul></dd>
             </div>
           </dl>
         </div>

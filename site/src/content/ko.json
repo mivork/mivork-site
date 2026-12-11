@@ -266,20 +266,29 @@
       "전문학교에서 Web 전공(2년제)",
       "고등학교에서 미술 계열 코스 수료"
     ],
+    "formLabel": "사업 형태",
+    "form": "개인사업자",
     "activitiesLabel": "활동",
     "activities": [
       "지역 어린이 식당에서의 지원 활동",
       "청소 봉사활동",
       "농업 지원"
     ],
+    "communityLabel": "지역 활동",
     "artLabel": "미술·제작",
     "art": [
       "유화·수채화",
       "포스터 제작(아날로그·디지털)",
       "공예(유리·도자기 제작)"
     ],
+    "craftLabel": "공예",
     "socialLabel": "SNS 및 활동 기록",
     "socialLinks": [
+      {
+        "label": "GitHub",
+        "username": "mivork",
+        "url": "https://github.com/mivork"
+      },
       {
         "label": "note",
         "username": "@zorinix_mivork",
@@ -289,11 +298,6 @@
         "label": "Instagram",
         "username": "@zorinix_mivork",
         "url": "https://www.instagram.com/zorinix_mivork/"
-      },
-      {
-        "label": "GitHub",
-        "username": "mivork",
-        "url": "https://github.com/mivork"
       },
       {
         "label": "X",

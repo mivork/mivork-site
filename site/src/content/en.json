@@ -266,20 +266,29 @@
       "Specialized in Web at a vocational college (2-year program)",
       "Completed an art course in high school"
     ],
+    "formLabel": "Business type",
+    "form": "Sole proprietor",
     "activitiesLabel": "Activities",
     "activities": [
       "Community kitchen volunteer for children",
       "Neighborhood cleanup volunteer",
       "Agricultural work"
     ],
+    "communityLabel": "Community activities",
     "artLabel": "Art and crafts",
     "art": [
       "Oil and watercolor painting",
       "Poster design (analog and digital)",
       "Craftwork (glass and ceramics)"
     ],
+    "craftLabel": "Crafts",
     "socialLabel": "Social Media & Updates",
     "socialLinks": [
+      {
+        "label": "GitHub",
+        "username": "mivork",
+        "url": "https://github.com/mivork"
+      },
       {
         "label": "note",
         "username": "@zorinix_mivork",
@@ -289,11 +298,6 @@
         "label": "Instagram",
         "username": "@zorinix_mivork",
         "url": "https://www.instagram.com/zorinix_mivork/"
-      },
-      {
-        "label": "GitHub",
-        "username": "mivork",
-        "url": "https://github.com/mivork"
       },
       {
         "label": "X",

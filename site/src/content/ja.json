@@ -266,20 +266,29 @@
       "専門学校にてWebを専攻（2年制）",
       "高校では美術系コースを修了"
     ],
+    "formLabel": "事業形態",
+    "form": "個人事業主",
     "activitiesLabel": "活動",
     "activities": [
       "地域の子ども食堂での支援活動",
       "清掃ボランティア",
       "農業の手伝い"
     ],
+    "communityLabel": "地域活動",
     "artLabel": "美術・制作",
     "art": [
       "油絵・水彩画",
       "ポスター制作（アナログ・デジタル）",
       "工芸（ガラス・陶器の制作）"
     ],
+    "craftLabel": "工芸",
     "socialLabel": "SNS・活動記録",
     "socialLinks": [
+      {
+        "label": "GitHub",
+        "username": "mivork",
+        "url": "https://github.com/mivork"
+      },
       {
         "label": "note",
         "username": "@zorinix_mivork",
@@ -289,11 +298,6 @@
         "label": "Instagram",
         "username": "@zorinix_mivork",
         "url": "https://www.instagram.com/zorinix_mivork/"
-      },
-      {
-        "label": "GitHub",
-        "username": "mivork",
-        "url": "https://github.com/mivork"
       },
       {
         "label": "X",
