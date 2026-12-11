@@ -27,7 +27,7 @@ const about = (ctx: RenderContext): string => {
   const body = c.body.map((p) => `<p data-reveal>${h(p)}</p>`);
   const points = c.points.map(
     (point, i) => `<li class="feature" data-reveal>
-          <span class="feature__number" aria-hidden="true">0${i + 1}</span>
+          <span class="feature__number" aria-hidden="true">00${i + 1}</span>
           <h3 class="feature__title">${ABOUT_ICONS[i] ? `<span class="feature__icon">${ABOUT_ICONS[i]}</span>` : ''}${h(point.title)}</h3>
           <p class="feature__text">${h(point.text)}</p>
         </li>`,
@@ -139,7 +139,7 @@ const processSection = (ctx: RenderContext): string => {
   const c = ctx.content.process;
   const steps = c.steps.map(
     (step, i) => `<li class="process-step" data-reveal>
-          <span class="process-step__number" aria-hidden="true">${i + 1}</span>
+          <span class="process-step__number" aria-hidden="true">0${i + 1}</span>
           <div class="process-step__body">
             <h3 class="process-step__title">${PROCESS_ICONS[i] ? `<span class="process-step__icon">${PROCESS_ICONS[i]}</span>` : ''}${h(step.title)}</h3>
             <p class="process-step__text">${h(step.text)}</p>
