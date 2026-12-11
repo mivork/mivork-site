@@ -323,3 +323,15 @@
     content: none;
   }
 }
+
+@layer components {
+  .process-step__number {
+    inline-size: auto;
+    block-size: auto;
+    border-radius: 0;
+    background-color: transparent;
+    color: var(--color-brand-blue);
+    font-size: var(--font-size-large);
+    letter-spacing: 0.08em;
+  }
+}
