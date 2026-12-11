@@ -4,7 +4,7 @@
   "ogLocale": "en_US",
   "meta": {
     "title": "Mivork | Beyond what searching can reach.",
-    "description": "Mivork turns ideas into working results with technology, from web development to infrastructure. We accept requests across 11 services, in Japanese, English and Korean."
+    "description": "Mivork turns ideas into working results with technology, from web development to infrastructure. We accept requests across 12 services, in Japanese, English and Korean."
   },
   "ui": {
     "skip": "Skip to main content",
@@ -61,7 +61,7 @@
   "services": {
     "eyebrow": "Services",
     "heading": "Services",
-    "lead": "We accept requests in the following 11 areas. Requests that span several areas are welcome too.",
+    "lead": "We accept requests in the following 12 areas. Requests that span several areas are welcome too.",
     "items": [
       {
         "id": "infrastructure",
@@ -182,6 +182,17 @@
           "FAQ development and maintenance",
           "Response history management and reporting",
           "Multilingual support handling"
+        ]
+      },
+      {
+        "id": "products",
+        "title": "Our own services",
+        "text": "We provide original services planned and developed by Mivork.",
+        "details": [
+          "Planning and development of business support tools",
+          "Web application delivery",
+          "Continuous improvement and updates",
+          "User feedback handling"
         ]
       }
     ],
