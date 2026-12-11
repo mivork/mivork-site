@@ -278,10 +278,28 @@
       "ポスター制作（アナログ・デジタル）",
       "工芸（ガラス・陶器の制作）"
     ],
-    "thoughtsLabel": "想い",
-    "thoughts": [
-      "調べれば多くのことが分かる時代になりました。それでも、調べただけでは形にならないことがあります。",
-      "Mivorkは、その先にある「実際に動くもの」を、ご依頼主と一緒につくっていきたいと考えています。"
+    "socialLabel": "SNS・活動記録",
+    "socialLinks": [
+      {
+        "label": "note",
+        "username": "@zorinix_mivork",
+        "url": "https://note.com/zorinix_mivork"
+      },
+      {
+        "label": "Instagram",
+        "username": "@zorinix_mivork",
+        "url": "https://www.instagram.com/zorinix_mivork/"
+      },
+      {
+        "label": "GitHub",
+        "username": "mivork",
+        "url": "https://github.com/mivork"
+      },
+      {
+        "label": "X",
+        "username": "@zorinix_mivork",
+        "url": "https://x.com/zorinix_mivork"
+      }
     ]
   },
   "contact": {

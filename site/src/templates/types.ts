@@ -66,8 +66,8 @@ export interface Content {
     activities: string[];
     artLabel: string;
     art: string[];
-    thoughtsLabel: string;
-    thoughts: string[];
+    socialLabel: string;
+    socialLinks: { label: string; username: string; url: string }[];
   };
   contact: {
     eyebrow: string;

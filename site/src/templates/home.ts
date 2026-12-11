@@ -173,7 +173,7 @@ const operator = (ctx: RenderContext): string => {
   const education = c.education.map((item) => `<li>${h(item)}</li>`);
   const activities = c.activities.map((item) => `<li>${h(item)}</li>`);
   const art = c.art.map((item) => `<li>${h(item)}</li>`);
-  const thoughts = c.thoughts.map((p) => `<p>${h(p)}</p>`);
+  const socialLinks = c.socialLinks.map((social) => `<li class="operator__social-item"><a class="operator__social-link" href="${h(social.url)}" target="_blank" rel="noopener noreferrer"><span class="operator__social-name">${h(social.label)}</span><span class="operator__social-username">${h(social.username)}</span><span class="operator__social-arrow" aria-hidden="true"></span></a></li>`);
   return `<section class="section operator" id="operator" data-section aria-labelledby="operator-title" data-section-label="${h(ctx.content.nav.operator)}">
     <div class="section__inner stack">
       ${sectionHeading('operator', c.eyebrow, c.heading)}
@@ -209,8 +209,8 @@ const operator = (ctx: RenderContext): string => {
         <div class="operator__card" data-reveal>
           <dl class="operator__list">
             <div class="operator__row">
-              <dt>${OPERATOR_ICONS.thoughts ?? ''}${h(c.thoughtsLabel)}</dt>
-              <dd class="stack stack--small">${join(thoughts, '')}</dd>
+              <dt>${OPERATOR_ICONS.thoughts ?? ''}${h(c.socialLabel)}</dt>
+              <dd><ul class="operator__social-list" role="list">${join(socialLinks, '')}</ul></dd>
             </div>
           </dl>
         </div>

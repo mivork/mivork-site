@@ -278,10 +278,28 @@
       "포스터 제작(아날로그·디지털)",
       "공예(유리·도자기 제작)"
     ],
-    "thoughtsLabel": "생각",
-    "thoughts": [
-      "검색하면 많은 것을 알 수 있는 시대가 되었습니다. 그래도 검색만으로는 형태가 되지 않는 것이 있습니다.",
-      "Mivork는 그 너머에 있는 \"실제로 움직이는 것\"을 의뢰인과 함께 만들어 가고 싶습니다."
+    "socialLabel": "SNS 및 활동 기록",
+    "socialLinks": [
+      {
+        "label": "note",
+        "username": "@zorinix_mivork",
+        "url": "https://note.com/zorinix_mivork"
+      },
+      {
+        "label": "Instagram",
+        "username": "@zorinix_mivork",
+        "url": "https://www.instagram.com/zorinix_mivork/"
+      },
+      {
+        "label": "GitHub",
+        "username": "mivork",
+        "url": "https://github.com/mivork"
+      },
+      {
+        "label": "X",
+        "username": "@zorinix_mivork",
+        "url": "https://x.com/zorinix_mivork"
+      }
     ]
   },
   "contact": {
