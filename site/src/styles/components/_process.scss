@@ -317,3 +317,9 @@
     }
   }
 }
+
+@layer components {
+  .process__steps::before {
+    content: none;
+  }
+}
