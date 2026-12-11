@@ -111,3 +111,26 @@
     font-size: var(--font-size-small);
   }
 }
+
+@layer components {
+  .hero__catch {
+    white-space: pre-line;
+  }
+
+  .hero__services {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    inline-size: 100%;
+
+    li {
+      padding-block: var(--space-2xs);
+      border-block-end: var(--border-width-thin) solid var(--color-border-default);
+    }
+  }
+
+  @media (width < 42rem) {
+    .hero__services {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+}

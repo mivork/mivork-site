@@ -28,7 +28,7 @@
   },
   "hero": {
     "label": "Introduction",
-    "catch": "Beyond what searching can reach.",
+    "catch": "Beyond what\nsearching can reach.",
     "sub": "Web development, infrastructure, and automation — the technology you need, in the form you need it.",
     "cta": "Contact us",
     "ctaSub": "See our services",
