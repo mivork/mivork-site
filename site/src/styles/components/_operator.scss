@@ -222,3 +222,19 @@
     align-content: center;
   }
 }
+
+@layer components {
+  .operator__social-arrow {
+    inline-size: auto;
+    block-size: auto;
+    border: 0;
+
+    &::before {
+      content: '↗';
+    }
+  }
+
+  .operator__social-item:first-child {
+    border-block-start: 0;
+  }
+}
