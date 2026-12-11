@@ -1,0 +1,33 @@
+@layer components {
+  .term {
+    position: relative;
+    border-block-end: 1px dotted var(--color-brand-orange);
+    cursor: help;
+
+    &::after {
+      content: attr(data-def);
+      position: absolute;
+      inset-block-end: calc(100% + 0.5rem);
+      inset-inline-start: 50%;
+      translate: -50% 0;
+      inline-size: max-content;
+      max-inline-size: 16rem;
+      padding: var(--space-2xs) var(--space-xs);
+      border: var(--border-width-thin) solid var(--color-border-default);
+      background-color: var(--color-bg-primary, #fff);
+      color: var(--color-text-primary);
+      font-size: var(--font-size-small);
+      line-height: 1.6;
+      white-space: normal;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity var(--duration-fast) var(--easing-standard);
+      z-index: 20;
+    }
+
+    &:hover::after,
+    &:focus-visible::after {
+      opacity: 1;
+    }
+  }
+}
