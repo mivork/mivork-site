@@ -200,3 +200,15 @@
     }
   }
 }
+
+@layer components {
+  @media (width >= 42rem) {
+    .process-step::before {
+      inset-inline-end: calc(var(--space-m) * -1);
+    }
+
+    .process-step:last-child::before {
+      inset-inline-end: 0;
+    }
+  }
+}
