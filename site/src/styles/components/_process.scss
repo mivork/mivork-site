@@ -236,3 +236,57 @@
     }
   }
 }
+
+@layer components {
+  .process__steps {
+    position: relative;
+
+    &::before {
+      content: '';
+      position: absolute;
+      inset-block-start: calc(var(--space-xl) / 2);
+      inset-inline: 0;
+      border-block-start: var(--border-width-thin) solid var(--color-border-default);
+    }
+  }
+
+  .process-step {
+    padding-block-start: 0;
+
+    &::before {
+      content: none;
+    }
+
+    &__number {
+      position: relative;
+      z-index: 1;
+    }
+
+    &__body {
+      margin-block-start: var(--space-m);
+    }
+  }
+
+  @media (width < 42rem) {
+    .process__steps::before {
+      inset-block: 0;
+      inset-inline: calc(var(--space-xl) / 2) auto;
+      border-block-start: 0;
+      border-inline-start: var(--border-width-thin) solid var(--color-border-default);
+    }
+
+    .process-step {
+      padding-inline-start: var(--space-xl);
+
+      &__number {
+        position: absolute;
+        inset-block-start: 0;
+        inset-inline-start: 0;
+      }
+
+      &__body {
+        margin-block-start: 0;
+      }
+    }
+  }
+}
