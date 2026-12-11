@@ -212,3 +212,27 @@
     }
   }
 }
+
+@layer components {
+  .process-step {
+    padding-block-start: calc(var(--space-xl) + var(--space-m));
+
+    &:not(:last-child)::after {
+      content: none;
+    }
+
+    &__text {
+      min-block-size: 3.2em;
+    }
+  }
+
+  @media (width < 42rem) {
+    .process-step {
+      padding-block-start: var(--space-s);
+
+      &__text {
+        min-block-size: 0;
+      }
+    }
+  }
+}
