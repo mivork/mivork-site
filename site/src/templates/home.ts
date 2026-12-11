@@ -27,7 +27,7 @@ const about = (ctx: RenderContext): string => {
   const body = c.body.map((p) => `<p data-reveal>${h(p)}</p>`);
   const points = c.points.map(
     (point, i) => `<li class="feature" data-reveal>
-          <h3 class="feature__title">${ABOUT_ICONS[i] ? `<span class="feature__icon">${ABOUT_ICONS[i]}</span>` : ''}${h(point.title)}</h3>
+          <h3 class="feature__title">${h(point.title)}</h3>
           <p class="feature__text">${h(point.text)}</p>
         </li>`,
   );
