@@ -17,7 +17,6 @@ const hero = (ctx: RenderContext): string => {
         <a class="button button--primary" href="#contact">${lucide('<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2"/><polyline points="22,6 12,13 2,6"/>')} ${h(c.hero.cta)}</a>
         <a class="button button--secondary" href="#services">${lucide('<line x1="5" x2="19" y1="12" y2="12"/><polyline points="12 5 19 12 12 19"/>')} ${h(c.hero.ctaSub)}</a>
       </div>
-      <ul class="hero__services" role="list">${c.services.items.filter((item) => item.id !== 'products').map((item) => `<li>${h(item.title)}</li>`).join('')}</ul>
       <a class="hero__scroll" href="#about" data-scroll-hint><span class="visually-hidden">${h(c.hero.scroll)}</span><span class="hero__scroll-line" aria-hidden="true"></span></a>
     </div>
   </section>`;
