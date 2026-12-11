@@ -238,3 +238,10 @@
     border-block-start: 0;
   }
 }
+
+@layer components {
+  .operator__row:last-child {
+    padding-block-end: var(--space-s);
+    border-block-end: var(--border-width-thin) solid var(--color-border-default);
+  }
+}
