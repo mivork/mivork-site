@@ -231,3 +231,26 @@
     }
   }
 }
+
+@layer components {
+  .about .section__lead {
+    color: var(--color-text-primary);
+  }
+
+  .about__body {
+    max-inline-size: none;
+    columns: 2;
+    column-gap: var(--space-xl);
+
+    p {
+      break-inside: avoid;
+      margin-block-end: var(--space-m);
+    }
+  }
+
+  @media (width < 42rem) {
+    .about__body {
+      columns: 1;
+    }
+  }
+}
