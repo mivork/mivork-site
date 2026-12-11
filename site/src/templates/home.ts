@@ -38,12 +38,6 @@ const about = (ctx: RenderContext): string => {
       <div class="about__body stack">
         ${join(body, '\n        ')}
       </div>
-      <figure class="about__diagram" data-reveal>
-        <svg viewBox="0 0 720 110" role="img" aria-label="${h(c.points.map((point) => point.title).join(' / '))}">
-          <line x1="120" y1="36" x2="600" y2="36" stroke="currentColor" stroke-width="1" opacity="0.35"/>
-          ${c.points.map((point, i) => `<circle cx="${120 + i * 240}" cy="36" r="7" fill="currentColor"/><text x="${120 + i * 240}" y="78" text-anchor="middle" fill="currentColor" font-size="15">${h(point.title)}</text>`).join('')}
-        </svg>
-      </figure>
       <ul class="about__features grid" role="list">
         ${join(points, '\n        ')}
       </ul>
