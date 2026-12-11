@@ -251,3 +251,9 @@
     border-block-end: 0;
   }
 }
+
+@layer components {
+  .operator__card {
+    border-block-start: 0;
+  }
+}
