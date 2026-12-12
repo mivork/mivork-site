@@ -397,3 +397,32 @@
     }
   }
 }
+
+@layer components {
+  @media (width < 48rem) {
+    .thumb-nav {
+      inline-size: min(70vw, 16rem);
+
+      &__list {
+        gap: var(--space-s);
+        padding: var(--space-s);
+        background-color: var(--color-bg-subtle);
+        border: var(--border-width-thin) solid var(--color-border-default);
+      }
+
+      &__link {
+        color: var(--color-text-primary);
+      }
+
+      &__page {
+        inline-size: 100%;
+        background-color: var(--color-bg-base);
+        border: var(--border-width-thin) solid var(--color-border-default);
+      }
+    }
+
+    body {
+      padding-block-end: 4.5rem;
+    }
+  }
+}
