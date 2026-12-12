@@ -223,3 +223,22 @@
     }
   }
 }
+
+@layer components {
+  @media (width < 62rem) {
+    .lang-switch__list {
+      flex-wrap: nowrap;
+      gap: 0;
+    }
+
+    .lang-switch__link {
+      padding-inline: var(--space-2xs);
+      font-size: 0.75rem;
+      white-space: nowrap;
+    }
+
+    .site-header__logo {
+      max-inline-size: 7rem;
+    }
+  }
+}
