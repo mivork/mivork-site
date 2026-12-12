@@ -191,3 +191,23 @@
     }
   }
 }
+
+@layer components {
+  @media (width >= 48rem) {
+    .thumb-nav {
+      &__link {
+        padding: 0;
+        gap: 0;
+      }
+
+      &__page {
+        block-size: calc(100% - 1rem);
+        aspect-ratio: auto;
+      }
+
+      &__number {
+        block-size: 1rem;
+      }
+    }
+  }
+}
