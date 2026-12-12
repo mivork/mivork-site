@@ -279,3 +279,37 @@
     }
   }
 }
+
+@layer components {
+  @media (width >= 48rem) {
+    .thumb-nav {
+      overflow-y: auto;
+      scrollbar-width: none;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+
+      &__list {
+        block-size: auto;
+        align-content: start;
+        gap: var(--space-2xs);
+        padding: var(--space-2xs);
+      }
+
+      li {
+        block-size: auto;
+      }
+
+      &__link {
+        block-size: auto;
+        gap: 2px;
+      }
+
+      &__page {
+        block-size: auto;
+        aspect-ratio: 16 / 9;
+      }
+    }
+  }
+}
