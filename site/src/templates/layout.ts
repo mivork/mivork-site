@@ -89,6 +89,11 @@ const header = (ctx: RenderContext): string => {
     <a class="site-header__brand" href="${pagePath(c.lang, 'home')}" aria-label="Mivork ${h(c.ui.home)}">
       ${logoPicture('', 'site-header__logo')}
     </a>
+      <nav class="lang-switch" aria-label="${h(c.ui.langNav)}">
+        <ul class="lang-switch__list" role="list">
+          ${join(langItems, '\n          ')}
+        </ul>
+      </nav>
     <button class="site-header__menu-button" type="button" aria-expanded="false" aria-controls="site-menu" data-menu-button data-label-open="${h(c.ui.menuOpen)}" data-label-close="${h(c.ui.menuClose)}">
       <span class="site-header__menu-icon" aria-hidden="true"></span>
       <span class="visually-hidden" data-menu-label>${h(c.ui.menuOpen)}</span>
@@ -97,11 +102,6 @@ const header = (ctx: RenderContext): string => {
       <nav class="site-nav" aria-label="${h(c.ui.mainNav)}">
         <ul class="site-nav__list" role="list">
           ${join(navItems, '\n          ')}
-        </ul>
-      </nav>
-      <nav class="lang-switch" aria-label="${h(c.ui.langNav)}">
-        <ul class="lang-switch__list" role="list">
-          ${join(langItems, '\n          ')}
         </ul>
       </nav>
     </div>
