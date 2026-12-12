@@ -127,3 +127,28 @@
     }
   }
 }
+
+@layer components {
+  @media (width >= 48rem) {
+    .thumb-nav {
+      inset-block: var(--size-header) 0;
+      translate: none;
+
+      &__list {
+        block-size: 100%;
+        align-content: space-between;
+        background-color: var(--color-bg-secondary, rgb(40 44 52 / 88%));
+      }
+
+      &__link {
+        color: var(--color-text-primary);
+      }
+
+      &__page {
+        background-color: var(--color-bg-base);
+        color: var(--color-text-primary);
+        border: var(--border-width-thin) solid var(--color-border-default);
+      }
+    }
+  }
+}
