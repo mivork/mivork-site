@@ -366,3 +366,17 @@
     }
   }
 }
+
+@layer components {
+  .thumb-nav {
+    &__page {
+      aspect-ratio: auto;
+      block-size: auto;
+    }
+
+    &__image {
+      block-size: auto;
+      object-fit: contain;
+    }
+  }
+}
