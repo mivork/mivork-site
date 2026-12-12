@@ -75,7 +75,7 @@
       padding-block: var(--space-s) var(--space-2xs);
       overflow-y: auto;
       overscroll-behavior: contain;
-      scrollbar-width: thin;
+      scrollbar-width: none;
     }
 
     .main--home .section__heading {
@@ -110,5 +110,11 @@
   .section__heading {
     padding-block-end: var(--space-s);
     border-block-end: var(--border-width-thin) solid var(--color-border-default);
+  }
+}
+
+@layer components {
+  .section__inner::-webkit-scrollbar {
+    display: none;
   }
 }
