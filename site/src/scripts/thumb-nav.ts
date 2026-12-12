@@ -43,7 +43,7 @@ export const initThumbNav = (): void => {
     toggle.setAttribute('aria-expanded', String(open));
   });
 
-  nav.addEventListener('wheel', (e) => e.stopPropagation(), { passive: true });
+  nav.addEventListener('wheel', (e) => { e.stopPropagation(); e.stopImmediatePropagation(); }, { passive: true, capture: true });
   document.body.append(nav, toggle);
 
   const observer = new IntersectionObserver(
