@@ -242,3 +242,12 @@
     }
   }
 }
+
+@layer components {
+  @media (width >= 62rem) {
+    .site-header__brand { order: 1; }
+    .site-header__menu { order: 2; margin-inline-start: auto; }
+    .lang-switch { order: 3; }
+    .site-header__menu-button { order: 4; }
+  }
+}
