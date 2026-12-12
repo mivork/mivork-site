@@ -105,3 +105,25 @@
     }
   }
 }
+
+@layer components {
+  .thumb-nav {
+    &__list {
+      background-color: rgb(40 44 52 / 88%);
+    }
+
+    &__label {
+      font-size: 0.625rem;
+    }
+
+    &__link[aria-current] .thumb-nav__number {
+      color: var(--color-brand-orange);
+      font-weight: var(--font-weight-bold);
+    }
+
+    &__link:hover .thumb-nav__page {
+      outline: 1px solid #fff;
+      outline-offset: 1px;
+    }
+  }
+}
