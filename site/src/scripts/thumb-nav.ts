@@ -22,7 +22,7 @@ export const initThumbNav = (): void => {
       const img = document.createElement('img');
       img.alt = '';
       img.className = 'thumb-nav__image';
-      img.src = `/images/thumbs/${section.id}.png`;
+      img.src = `/images/thumbs/${section.id}.png?v=2`;
       preview.append(img);
     }
     link.addEventListener('click', () => nav.classList.remove('is-open'));
