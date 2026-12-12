@@ -57,3 +57,20 @@
     display: none;
   }
 }
+
+@layer base {
+  html,
+  body,
+  main,
+  section {
+    scrollbar-width: none !important;
+  }
+
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar,
+  main::-webkit-scrollbar,
+  section::-webkit-scrollbar {
+    display: none !important;
+    inline-size: 0 !important;
+  }
+}
