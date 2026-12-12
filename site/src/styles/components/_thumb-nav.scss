@@ -345,3 +345,11 @@
     }
   }
 }
+
+@layer components {
+  @media (width >= 48rem) {
+    body {
+      padding-inline-end: 12rem;
+    }
+  }
+}
