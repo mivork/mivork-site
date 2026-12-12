@@ -313,3 +313,9 @@
     }
   }
 }
+
+@layer components {
+  .thumb-nav {
+    overscroll-behavior: contain;
+  }
+}
