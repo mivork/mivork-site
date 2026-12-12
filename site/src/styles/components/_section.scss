@@ -118,3 +118,11 @@
     display: none;
   }
 }
+
+@layer components {
+  @media (width < 48rem) {
+    .main--home .section {
+      min-block-size: 100dvh;
+    }
+  }
+}
