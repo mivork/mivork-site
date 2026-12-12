@@ -18,14 +18,12 @@ export const initThumbNav = (): void => {
     link.href = `#${section.id}`;
     link.innerHTML = `<span class="thumb-nav__page" aria-hidden="true"><span class="thumb-nav__preview"></span></span><span class="thumb-nav__number">${i + 1}</span>`;
     const preview = link.querySelector('.thumb-nav__preview');
-    const inner = section.querySelector('.section__inner');
-    if (preview && inner) {
-      const clone = inner.cloneNode(true) as HTMLElement;
-      clone.querySelectorAll('a, button, input, select, textarea, [id]').forEach((el) => {
-        el.removeAttribute('id');
-        if (el instanceof HTMLAnchorElement) el.removeAttribute('href');
-      });
-      preview.append(clone);
+    if (preview) {
+      const img = document.createElement('img');
+      img.alt = '';
+      img.className = 'thumb-nav__image';
+      preview.append(img);
+      captureSection(section, img);
     }
     link.addEventListener('click', () => nav.classList.remove('is-open'));
     item.append(link);
@@ -58,4 +56,28 @@ export const initThumbNav = (): void => {
     { rootMargin: '-45% 0px -45% 0px' },
   );
   sections.forEach((section) => observer.observe(section));
+};
+
+type Html2Canvas = (el: HTMLElement, opts: Record<string, unknown>) => Promise<HTMLCanvasElement>;
+
+let html2canvasPromise: Promise<Html2Canvas> | null = null;
+const loadHtml2Canvas = (): Promise<Html2Canvas> => {
+  html2canvasPromise ??= new Promise((resolve, reject) => {
+    const script = document.createElement('script');
+    script.src = 'https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js';
+    script.onload = () => resolve((window as unknown as { html2canvas: Html2Canvas }).html2canvas);
+    script.onerror = reject;
+    document.head.append(script);
+  });
+  return html2canvasPromise;
+};
+
+const captureSection = async (section: HTMLElement, img: HTMLImageElement): Promise<void> => {
+  try {
+    const html2canvas = await loadHtml2Canvas();
+    const canvas = await html2canvas(section, { scale: 0.15, logging: false, useCORS: true });
+    img.src = canvas.toDataURL('image/png');
+  } catch {
+    img.remove();
+  }
 };
