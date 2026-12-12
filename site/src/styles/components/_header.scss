@@ -213,3 +213,13 @@
     }
   }
 }
+
+@layer components {
+  @media (width < 62rem) {
+    .site-header__menu {
+      inset-block-end: 0;
+      block-size: calc(100dvh - var(--size-header));
+      max-block-size: none;
+    }
+  }
+}
