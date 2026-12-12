@@ -389,3 +389,11 @@
     }
   }
 }
+
+@layer components {
+  @media (width >= 48rem) {
+    .thumb-nav__list {
+      gap: var(--space-l);
+    }
+  }
+}
