@@ -175,3 +175,19 @@
     }
   }
 }
+
+@layer components {
+  @media (width >= 48rem) {
+    .thumb-nav {
+      inline-size: 7.5rem;
+
+      &__page {
+        inline-size: 100%;
+      }
+
+      &__label {
+        white-space: nowrap;
+      }
+    }
+  }
+}
