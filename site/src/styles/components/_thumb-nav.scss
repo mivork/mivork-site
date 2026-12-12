@@ -236,3 +236,20 @@
     }
   }
 }
+
+@layer components {
+  .thumb-nav {
+    &__preview {
+      display: block;
+      inline-size: 75rem;
+      transform: scale(0.09);
+      transform-origin: top left;
+      pointer-events: none;
+    }
+
+    &__page {
+      position: relative;
+      padding: 0;
+    }
+  }
+}

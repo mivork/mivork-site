@@ -16,9 +16,17 @@ export const initThumbNav = (): void => {
     const link = document.createElement('a');
     link.className = 'thumb-nav__link';
     link.href = `#${section.id}`;
-    link.innerHTML = `<span class="thumb-nav__page"><span class="thumb-nav__label"></span><span class="thumb-nav__lines" aria-hidden="true"></span></span><span class="thumb-nav__number">${i + 1}</span>`;
-    const label = link.querySelector('.thumb-nav__label');
-    if (label) label.textContent = section.dataset.sectionLabel ?? section.id;
+    link.innerHTML = `<span class="thumb-nav__page" aria-hidden="true"><span class="thumb-nav__preview"></span></span><span class="thumb-nav__number">${i + 1}</span>`;
+    const preview = link.querySelector('.thumb-nav__preview');
+    const inner = section.querySelector('.section__inner');
+    if (preview && inner) {
+      const clone = inner.cloneNode(true) as HTMLElement;
+      clone.querySelectorAll('a, button, input, select, textarea, [id]').forEach((el) => {
+        el.removeAttribute('id');
+        if (el instanceof HTMLAnchorElement) el.removeAttribute('href');
+      });
+      preview.append(clone);
+    }
     link.addEventListener('click', () => nav.classList.remove('is-open'));
     item.append(link);
     list.append(item);
