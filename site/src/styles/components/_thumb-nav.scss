@@ -353,3 +353,16 @@
     }
   }
 }
+
+@layer components {
+  .thumb-nav__number {
+    display: none;
+  }
+
+  @media (width >= 48rem) {
+    .thumb-nav__list {
+      gap: var(--space-2xs);
+      padding: var(--space-2xs);
+    }
+  }
+}
