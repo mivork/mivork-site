@@ -319,3 +319,29 @@
     overscroll-behavior: contain;
   }
 }
+
+@layer components {
+  @media (width >= 48rem) {
+    .thumb-nav {
+      border-inline-start: var(--border-width-thin) solid var(--color-border-default);
+
+      &__list {
+        gap: var(--space-s);
+        padding: var(--space-s);
+      }
+
+      &__page {
+        border-radius: var(--radius-small);
+        box-shadow: 0 1px 4px rgb(0 0 0 / 12%);
+      }
+
+      &__link:hover .thumb-nav__page {
+        outline: 1px solid var(--color-brand-blue);
+      }
+
+      &__link[aria-current] .thumb-nav__page {
+        outline: 2px solid var(--color-brand-orange);
+      }
+    }
+  }
+}
