@@ -211,3 +211,28 @@
     }
   }
 }
+
+@layer components {
+  @media (width >= 48rem) {
+    .thumb-nav {
+      &__page {
+        padding: var(--space-2xs);
+        gap: var(--space-2xs);
+      }
+
+      &__label {
+        font-size: 0.75rem;
+      }
+
+      &__lines {
+        block-size: auto;
+        flex: 1;
+        background: repeating-linear-gradient(to bottom, var(--color-border-default) 0 3px, transparent 3px 10px);
+      }
+
+      &__number {
+        font-size: 0.75rem;
+      }
+    }
+  }
+}
