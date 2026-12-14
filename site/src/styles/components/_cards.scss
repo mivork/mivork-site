@@ -218,9 +218,7 @@
       line-height: 1.6;
     }
   }
-}
 
-@layer components {
   .about__diagram {
     margin: 0;
     color: var(--color-brand-blue);
@@ -230,9 +228,7 @@
       block-size: auto;
     }
   }
-}
 
-@layer components {
   .about .section__lead {
     color: var(--color-text-primary);
   }

@@ -104,25 +104,104 @@
   .js.has-motion [data-reveal] {
     opacity: 0;
   }
-}
 
-@layer components {
   .section__heading {
     padding-block-end: var(--space-s);
     border-block-end: var(--border-width-thin) solid var(--color-border-default);
   }
-}
 
-@layer components {
   .section__inner::-webkit-scrollbar {
     display: none;
   }
-}
 
-@layer components {
   @media (width < 48rem) {
     .main--home .section {
       min-block-size: 100dvh;
     }
   }
+
+  .section__inner {
+    border-block-start: none;
+  }
+
+  body .section__inner {
+    border: none !important;
+  }
+
+  body .section:nth-of-type(even) {
+    border-block-start: none !important;
+  }
+
+  body .section {
+    border-block: none !important;
+  }
+
+  
+
+  @media (width >= 48rem) {
+    
+      }
+
+  @media (width >= 48rem) {
+      }
+
+  @media (width >= 48rem) {
+    
+      }
+
+  @media (width >= 48rem) {
+      }
+
+  @media (width >= 48rem) {
+    .main--home .section {
+      padding-block: calc(var(--size-header) + var(--space-s)) var(--space-s) !important;
+      line-height: 1.5;
+    }
+  }
+
+  @media (width >= 48rem) {
+    .main--home .section {
+      line-height: 1.36;
+    }
+  }
+
+  @media (width < 48rem) {
+    .bg-canvas {
+      opacity: 0.35;
+    }
+  }
+
+  @media (width < 48rem) {
+    .bg-canvas {
+      display: none !important;
+    }
+  }
+
+  .bg-canvas {
+    display: block !important;
+    opacity: 1 !important;
+  }
+
+  .main--home .section:nth-of-type(even) {
+    background-color: transparent !important;
+  }
+
+  .bg-canvas { display: none !important; }
+  .main--home .section::before {
+    content: "";
+    position: absolute;
+    inline-size: 180px;
+    block-size: 2px;
+    background: linear-gradient(90deg, transparent, #b85b22);
+    transform: rotate(-25deg);
+    animation: shooting 7s linear infinite;
+    pointer-events: none;
+  }
+  @keyframes shooting {
+    0% { inset-block-start: 10%; inset-inline-start: 90%; opacity: 0; }
+    10% { opacity: 1; }
+    35% { inset-block-start: 55%; inset-inline-start: 10%; opacity: 0; }
+    100% { inset-block-start: 55%; inset-inline-start: 10%; opacity: 0; }
+  }
 }
+

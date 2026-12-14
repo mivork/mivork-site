@@ -91,9 +91,7 @@
       min-inline-size: 0;
     }
   }
-}
 
-@layer components {
   .hero__catch {
     font-size: clamp(2.75rem, 6vw, 4.5rem);
     line-height: 1.25;
@@ -110,9 +108,7 @@
     color: var(--color-text-secondary);
     font-size: var(--font-size-small);
   }
-}
 
-@layer components {
   .hero__catch {
     white-space: pre-line;
   }
