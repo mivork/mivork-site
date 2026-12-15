@@ -34,3 +34,19 @@ const alignLegalNav = (): void => {
 alignLegalNav();
 window.addEventListener('load', alignLegalNav);
 window.addEventListener('resize', alignLegalNav);
+
+/** ロゴの左端を本文の左端に合わせる（ホームと同じ位置関係にする） */
+const alignLogo = (): void => {
+  const inner = document.querySelector<HTMLElement>('.site-header__inner');
+  const legal = document.querySelector<HTMLElement>('.legal');
+  if (!inner || !legal) return;
+  if (window.innerWidth < 1024) {
+    inner.style.removeProperty('padding-inline-start');
+    return;
+  }
+  inner.style.paddingInlineStart = `${Math.round(legal.getBoundingClientRect().left)}px`;
+};
+
+alignLogo();
+window.addEventListener('load', alignLogo);
+window.addEventListener('resize', alignLogo);
