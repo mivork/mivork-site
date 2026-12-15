@@ -466,7 +466,20 @@
 
   @media (width < 48rem) {
     .main--legal {
-      padding-inline: var(--space-m);
+      padding: var(--size-header) 0 var(--space-3xl);
+    }
+
+    .legal-layout {
+      gap: 0;
+    }
+
+    .legal-toc {
+      border-inline: 0;
+      border-block-start: 0;
+    }
+
+    .legal {
+      margin-inline: var(--space-m);
     }
 
     .legal {
