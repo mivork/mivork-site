@@ -482,6 +482,22 @@
       margin-inline: var(--space-m);
     }
 
+    .legal-toc.is-open nav {
+      position: fixed;
+      inset-block: calc(var(--size-header) + 2.75rem) 0;
+      inset-inline: 0;
+      z-index: 40;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      background-color: var(--color-bg-base);
+    }
+
+    html:has(.legal-toc.is-open),
+    body:has(.legal-toc.is-open) {
+      overflow: hidden !important;
+      overscroll-behavior: none;
+    }
+
     .legal {
       padding: var(--space-l) var(--space-m);
     }
