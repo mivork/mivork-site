@@ -486,6 +486,11 @@
       margin-inline: var(--space-m);
     }
 
+    .legal__section,
+    .legal__table tr {
+      scroll-margin-block-start: calc(var(--size-header) + 3.5rem);
+    }
+
     .legal-toc.is-open nav {
       position: fixed;
       inset-block: calc(var(--size-header) + 2.75rem) 0;

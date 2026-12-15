@@ -6,6 +6,13 @@ initMenu();
 initLanguageMemory();
 
 const treeToggle = document.querySelector<HTMLButtonElement>('[data-legal-tree-toggle]');
+document.querySelectorAll<HTMLAnchorElement>('.legal-tree__children a').forEach((link) => {
+  link.addEventListener('click', () => {
+    treeToggle?.closest('.legal-toc')?.classList.remove('is-open');
+    treeToggle?.setAttribute('aria-expanded', 'false');
+  });
+});
+
 treeToggle?.addEventListener('click', () => {
   const toc = treeToggle.closest('.legal-toc');
   const open = toc?.classList.toggle('is-open') ?? false;
