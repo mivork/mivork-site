@@ -15,8 +15,20 @@ export const verifyTurnstile = async (secret: string, token: string, ip: string 
   form.append('idempotency_key', crypto.randomUUID());
 
   const response = await fetch(VERIFY_URL, { method: 'POST', body: form });
-  if (!response.ok) return false;
+  if (!response.ok) {
+    console.error('Turnstile siteverify HTTP error', response.status);
+    return false;
+  }
   const result = (await response.json()) as SiteverifyResponse;
   // 別のサイトで取ったトークンを使い回されないよう、ホスト名も確かめる
-  return result.success && (!result.hostname || result.hostname === expectedHost);
+  const ok = result.success && (!result.hostname || result.hostname === expectedHost);
+  if (!ok) {
+    console.error('Turnstile verification failed', {
+      success: result.success,
+      hostname: result.hostname ?? null,
+      expectedHost,
+      errorCodes: result['error-codes'] ?? [],
+    });
+  }
+  return ok;
 };
