@@ -22,20 +22,19 @@ const legalBody = (doc: LegalDocument): string =>
 
 const toc = (ctx: RenderContext, items: string[]): string => {
   const c = ctx.content;
-  const labels: Record<(typeof LEGAL_KINDS)[number], string> = {
-    privacy: c.footer.privacy,
-    terms: c.footer.terms,
-    tokushoho: c.footer.tokushoho,
-  };
+  const labels: Record<(typeof LEGAL_KINDS)[number], string> =
+    c.lang === 'en'
+      ? { privacy: 'Privacy', terms: 'Terms', tokushoho: 'Legal Notice' }
+      : { privacy: c.footer.privacy, terms: c.footer.terms, tokushoho: c.footer.tokushoho };
   const folders = LEGAL_KINDS.map((kind) => {
     const current = ctx.kind === kind;
     const children = current
       ? `<ol class="legal-tree__children" role="list">
-          ${items.map((item, index) => `<li><a href="#section-${index + 1}"><span class="legal-tree__file" aria-hidden="true"></span>${h(item)}</a></li>`).join('\n          ')}
+          ${items.map((item, index) => `<li><a href="#section-${index + 1}" title="${h(item)}"><span class="legal-tree__file" aria-hidden="true"></span><span class="legal-tree__label">${h(item)}</span></a></li>`).join('\n          ')}
         </ol>`
       : '';
     return `<li class="legal-tree__folder${current ? ' is-open' : ''}">
-        <a href="${pagePath(c.lang, kind)}"${current ? ' aria-current="page"' : ''}><span class="legal-tree__chevron" aria-hidden="true"></span><span class="legal-tree__folder-icon" aria-hidden="true"></span>${h(labels[kind])}</a>
+        <a href="${pagePath(c.lang, kind)}" title="${h(c.footer[kind])}"${current ? ' aria-current="page"' : ''}><span class="legal-tree__chevron" aria-hidden="true"></span><span class="legal-tree__folder-icon" aria-hidden="true"></span><span class="legal-tree__label">${h(labels[kind])}</span></a>
         ${children}
       </li>`;
   }).join('\n        ');
