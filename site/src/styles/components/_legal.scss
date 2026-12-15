@@ -488,12 +488,29 @@
 
     .legal-toc.is-open nav {
       position: fixed;
-      inset-block: calc(var(--size-header) + 2.75rem) 0;
+      inset-block-start: calc(var(--size-header) + 2.75rem);
       inset-inline: 0;
       z-index: 40;
+      max-block-size: calc(100dvh - var(--size-header) - 2.75rem);
       overflow-y: auto;
       overscroll-behavior: contain;
+      border-block-end: var(--border-width-thin) solid var(--color-border-default);
       background-color: var(--color-bg-base);
+      scrollbar-width: none;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+
+    .legal-tree__root,
+    .legal-tree__workspace {
+      display: none;
+    }
+
+    .legal-tree-toggle:focus-visible {
+      outline: none;
+      background-color: var(--color-bg-subtle);
     }
 
     html:has(.legal-toc.is-open),
