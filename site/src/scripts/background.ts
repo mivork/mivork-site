@@ -52,7 +52,7 @@ export const startBackgroundScene = (canvas: HTMLCanvasElement, _options: Option
     });
   };
 
-  for (let i = 0; i < 14; i += 1) {
+  for (let i = 0; i < 3; i += 1) {
     spawn();
     const meteor = meteors[i];
     if (meteor) {
@@ -66,10 +66,7 @@ export const startBackgroundScene = (canvas: HTMLCanvasElement, _options: Option
   const tick = (): void => {
     frame += 1;
     ctx.clearRect(0, 0, width, height);
-    if (frame % 9 === 0) {
-      const count = 2 + Math.floor(Math.random() * 3);
-      for (let i = 0; i < count; i += 1) spawn();
-    }
+    if (frame % 40 === 0 && meteors.length < 3) spawn();
     for (let i = meteors.length - 1; i >= 0; i -= 1) {
       const meteor = meteors[i];
       if (!meteor) continue;
