@@ -81,4 +81,20 @@ export const initGlossary = (): void => {
     }
     node.replaceWith(fragment);
   }
+
+  // 画面端で説明がはみ出さないよう、表示位置をずらす
+  const adjust = (term: HTMLElement): void => {
+    const rect = term.getBoundingClientRect();
+    const tipWidth = Math.min(256, window.innerWidth - 32);
+    const center = rect.left + rect.width / 2;
+    let shift = 0;
+    if (center - tipWidth / 2 < 16) shift = 16 - (center - tipWidth / 2);
+    if (center + tipWidth / 2 > window.innerWidth - 16) shift = window.innerWidth - 16 - (center + tipWidth / 2);
+    term.style.setProperty('--tip-shift', `${shift}px`);
+  };
+  for (const term of document.querySelectorAll<HTMLElement>('.term')) {
+    term.addEventListener('mouseenter', () => adjust(term));
+    term.addEventListener('focus', () => adjust(term));
+    term.addEventListener('click', () => adjust(term));
+  }
 };

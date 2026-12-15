@@ -9,9 +9,9 @@
       position: absolute;
       inset-block-end: calc(100% + 0.5rem);
       inset-inline-start: 50%;
-      translate: -50% 0;
+      translate: calc(-50% + var(--tip-shift, 0px)) 0;
       inline-size: max-content;
-      max-inline-size: 16rem;
+      max-inline-size: min(16rem, calc(100vw - 2rem));
       padding: var(--space-2xs) var(--space-xs);
       border: var(--border-width-thin) solid var(--color-border-default);
       background-color: var(--color-bg-primary, #fff);
