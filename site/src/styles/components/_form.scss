@@ -403,3 +403,20 @@
     }
   }
 }
+
+@layer components {
+  .main--home .section:has(.error-summary:not([hidden])) {
+    .contact-form {
+      gap: var(--space-xs) var(--space-l);
+    }
+
+    .form-field__textarea {
+      block-size: 3rem;
+      min-block-size: 3rem;
+    }
+
+    .section__heading {
+      margin-block-end: var(--space-xs);
+    }
+  }
+}
