@@ -1,12 +1,11 @@
 // トップページの入口
-import { initLanguageMemory, initMenu, markJsEnabled, prefersReducedMotion, redirectToRememberedLanguage } from './common.ts';
+import { initLanguageMemory, initMenu, markJsEnabled, prefersReducedMotion } from './common.ts';
 import { FullPage } from './fullpage.ts';
 import { initReveal } from './reveal.ts';
 import { initContactForm } from './contact-form.ts';
 import { initGlossary } from './glossary.ts';
 import { initThumbNav } from './thumb-nav.ts';
 
-redirectToRememberedLanguage();
 markJsEnabled();
 initMenu();
 initLanguageMemory();
