@@ -378,3 +378,28 @@
     }
   }
 }
+
+@layer components {
+  .main--home .section:has(.error-summary:not([hidden])) {
+    .section__eyebrow,
+    .section__lead,
+    .form-field__error,
+    .form-field__hint {
+      display: none;
+    }
+
+    .section__heading {
+      font-size: 1.375rem;
+      margin-block-end: var(--space-s);
+    }
+
+    .form-field__textarea {
+      block-size: 3.5rem;
+      min-block-size: 3.5rem;
+    }
+
+    .form-field__label {
+      font-size: var(--font-size-small);
+    }
+  }
+}
