@@ -658,3 +658,15 @@
     display: block;
   }
 }
+
+@layer components {
+  @media (prefers-color-scheme: dark) {
+    .thumb-nav__image {
+      filter: invert(0.92) hue-rotate(180deg) brightness(0.95);
+    }
+
+    .thumb-nav__page {
+      background-color: var(--color-bg-subtle);
+    }
+  }
+}

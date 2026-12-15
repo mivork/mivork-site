@@ -189,3 +189,15 @@
   .bg-canvas { display: block !important; opacity: 1 !important; }
 }
 
+
+@layer components {
+  @media (48rem <= width < 75rem) {
+    .main--home .section {
+      padding-block: var(--space-xl) var(--space-l) !important;
+    }
+
+    .main--home .section:first-of-type {
+      padding-block-start: calc(var(--size-header) + var(--space-xl)) !important;
+    }
+  }
+}
