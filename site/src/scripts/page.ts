@@ -35,18 +35,25 @@ alignLegalNav();
 window.addEventListener('load', alignLegalNav);
 window.addEventListener('resize', alignLegalNav);
 
-/** ロゴの左端を本文の左端に合わせる（ホームと同じ位置関係にする） */
-const alignLogo = (): void => {
+/** ホームと同じヘッダー配置にする（ロゴ・本文の左端をホームの本文位置に合わせる） */
+const alignHomeHeader = (): void => {
   const inner = document.querySelector<HTMLElement>('.site-header__inner');
-  const legal = document.querySelector<HTMLElement>('.legal');
-  if (!inner || !legal) return;
+  const shell = document.querySelector<HTMLElement>('.legal-shell');
+  const lang = document.querySelector<HTMLElement>('.lang-switch__list');
+  if (!inner || !shell || !lang) return;
   if (window.innerWidth < 1024) {
     inner.style.removeProperty('padding-inline-start');
+    shell.style.removeProperty('margin-inline-start');
     return;
   }
-  inner.style.paddingInlineStart = `${Math.round(legal.getBoundingClientRect().left)}px`;
+  const sidebarWidth = document.documentElement.clientWidth - lang.getBoundingClientRect().left;
+  const available = document.documentElement.clientWidth - sidebarWidth;
+  const contentLeft = 32 + Math.max(0, (available - 64 - 1152) / 2);
+  inner.style.paddingInlineStart = `${Math.round(contentLeft - 3)}px`;
+  shell.style.marginInlineStart = `${Math.round(contentLeft - 32)}px`;
+  shell.style.marginInlineEnd = 'auto';
 };
 
-alignLogo();
-window.addEventListener('load', alignLogo);
-window.addEventListener('resize', alignLogo);
+alignHomeHeader();
+window.addEventListener('load', alignHomeHeader);
+window.addEventListener('resize', alignHomeHeader);
