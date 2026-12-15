@@ -11,3 +11,26 @@ treeToggle?.addEventListener('click', () => {
   const open = toc?.classList.toggle('is-open') ?? false;
   treeToggle.setAttribute('aria-expanded', String(open));
 });
+
+/** PCでは右ナビゲーションの左端を、ヘッダーの言語切替の位置に合わせる */
+const alignLegalNav = (): void => {
+  const toc = document.querySelector<HTMLElement>('.legal-toc');
+  const main = document.querySelector<HTMLElement>('.main--legal');
+  const lang = document.querySelector<HTMLElement>('.lang-switch__list');
+  if (!toc || !main || !lang) return;
+  if (window.innerWidth < 1024) {
+    toc.style.removeProperty('left');
+    toc.style.removeProperty('width');
+    main.style.removeProperty('padding-right');
+    return;
+  }
+  const x = Math.round(lang.getBoundingClientRect().left);
+  const width = document.documentElement.clientWidth - x;
+  toc.style.left = `${x}px`;
+  toc.style.width = `${width}px`;
+  main.style.paddingRight = `${width + 32}px`;
+};
+
+alignLegalNav();
+window.addEventListener('load', alignLegalNav);
+window.addEventListener('resize', alignLegalNav);
