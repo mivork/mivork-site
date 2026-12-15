@@ -4,7 +4,7 @@
     flex-direction: column;
     min-block-size: 100dvh;
     padding-inline-end: 0 !important;
-    background-color: var(--color-bg-subtle);
+    background-color: var(--color-bg-base);
   }
 
   .main--legal {
@@ -69,7 +69,7 @@
   .legal-toc {
     order: -1;
     border: var(--border-width-thin) solid var(--color-border-default);
-    background-color: var(--color-bg-raised);
+    background-color: var(--color-bg-base);
     font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     font-size: 0.8125rem;
   }
@@ -237,9 +237,9 @@
 
   .legal {
     min-inline-size: 0;
-    padding: clamp(var(--space-l), 4vw, var(--space-2xl));
-    border: var(--border-width-thin) solid var(--color-border-default);
-    background-color: var(--color-bg-raised);
+    padding: clamp(var(--space-l), 4vw, var(--space-2xl)) 0;
+    border: 0;
+    background-color: transparent;
     box-shadow: none;
     color: var(--color-text-primary);
     line-height: 1.85;
