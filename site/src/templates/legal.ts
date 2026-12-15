@@ -54,6 +54,11 @@ const toc = (ctx: RenderContext, items: string[]): string => {
       </li>`;
   }).join('\n        ');
   return `<aside class="legal-toc">
+    <button class="legal-tree-toggle" type="button" aria-expanded="false" data-legal-tree-toggle>
+      <span class="legal-tree__folder-icon" aria-hidden="true"></span>
+      <span>MIVORK</span>
+      <span class="legal-tree-toggle__chevron" aria-hidden="true"></span>
+    </button>
     <nav aria-label="Contents">
       <p class="legal-tree__root">MIVORK</p>
       <ul class="legal-tree" role="list">
