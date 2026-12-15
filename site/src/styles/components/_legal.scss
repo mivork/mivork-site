@@ -7,6 +7,10 @@
     background-color: var(--color-bg-base);
   }
 
+  body.page--legal .site-footer {
+    margin-block-start: auto;
+  }
+
   .main--legal {
     flex: 1;
     padding: calc(var(--size-header) + var(--space-xl)) var(--space-l) var(--space-3xl);
