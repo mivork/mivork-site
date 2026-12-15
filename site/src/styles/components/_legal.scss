@@ -67,7 +67,119 @@
   }
 
   .legal-toc {
-    display: none;
+    order: -1;
+    border: var(--border-width-thin) solid var(--color-border-default);
+    background-color: var(--color-bg-raised);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.8125rem;
+  }
+
+  .legal-tree {
+    margin: 0;
+    padding: var(--space-xs) 0 var(--space-s);
+    list-style: none;
+
+    &__root {
+      margin: 0;
+      padding: var(--space-s) var(--space-m) var(--space-xs);
+      color: var(--color-text-secondary);
+      font-size: 0.6875rem;
+      font-weight: var(--font-weight-bold);
+      letter-spacing: 0.14em;
+    }
+
+    &__folder > a,
+    &__children a {
+      display: flex;
+      align-items: center;
+      gap: var(--space-xs);
+      padding-block: 0.3rem;
+      color: var(--color-text-secondary);
+      line-height: 1.45;
+      text-decoration: none;
+
+      &:hover {
+        background-color: var(--color-bg-subtle);
+        color: var(--color-text-primary);
+      }
+
+      &:focus-visible {
+        outline: var(--focus-ring-width) solid var(--color-focus-ring);
+        outline-offset: -2px;
+      }
+    }
+
+    &__folder > a {
+      padding-inline: var(--space-s);
+      color: var(--color-text-primary);
+      font-weight: var(--font-weight-bold);
+    }
+
+    &__folder.is-open > a {
+      background-color: var(--color-bg-subtle);
+    }
+
+    &__chevron {
+      flex: none;
+      inline-size: 0;
+      block-size: 0;
+      border-block: 0.28rem solid transparent;
+      border-inline-start: 0.38rem solid var(--color-text-secondary);
+    }
+
+    &__folder.is-open &__chevron {
+      transform: rotate(90deg);
+    }
+
+    &__folder-icon {
+      position: relative;
+      flex: none;
+      inline-size: 1rem;
+      block-size: 0.72rem;
+      border: 1.5px solid var(--color-brand-blue, #174f86);
+      border-radius: 0.12rem;
+
+      &::before {
+        content: '';
+        position: absolute;
+        inset-block-start: -0.28rem;
+        inset-inline-start: -1.5px;
+        inline-size: 0.45rem;
+        block-size: 0.28rem;
+        border: 1.5px solid var(--color-brand-blue, #174f86);
+        border-block-end: 0;
+        border-start-start-radius: 0.12rem;
+        border-start-end-radius: 0.12rem;
+        background-color: var(--color-bg-raised);
+      }
+    }
+
+    &__children {
+      position: relative;
+      margin: 0 0 var(--space-xs) 1.55rem;
+      padding: 0;
+      list-style: none;
+
+      &::before {
+        content: '';
+        position: absolute;
+        inset-block: 0;
+        inset-inline-start: 0;
+        border-inline-start: var(--border-width-thin) solid var(--color-border-default);
+      }
+
+      a {
+        padding-inline: var(--space-m) var(--space-s);
+      }
+    }
+
+    &__file {
+      flex: none;
+      inline-size: 0.55rem;
+      block-size: 0.72rem;
+      border: 1.5px solid var(--color-brand-orange, #b85b22);
+      border-radius: 0.08rem;
+    }
   }
 
   .legal {
@@ -249,48 +361,19 @@
 
   @media (width >= 64rem) {
     .legal-layout {
-      grid-template-columns: 15rem minmax(0, 1fr);
+      grid-template-columns: minmax(0, 1fr) 17rem;
     }
 
     .legal-toc {
-      display: block;
+      order: initial;
       position: sticky;
       inset-block-start: calc(var(--size-header) + var(--space-l));
       max-block-size: calc(100dvh - var(--size-header) - var(--space-2xl));
       overflow-y: auto;
-      padding-inline-end: var(--space-s);
       scrollbar-width: none;
 
       &::-webkit-scrollbar {
         display: none;
-      }
-
-      ol {
-        display: grid;
-        gap: var(--space-2xs);
-        margin: 0;
-        padding: 0;
-        list-style: none;
-      }
-
-      a {
-        display: block;
-        padding: var(--space-xs) var(--space-s);
-        border-inline-start: 2px solid var(--color-border-default);
-        color: var(--color-text-secondary);
-        font-size: var(--font-size-small);
-        line-height: 1.5;
-        text-decoration: none;
-
-        &:hover {
-          border-inline-start-color: var(--color-brand-orange, #b85b22);
-          color: var(--color-text-primary);
-        }
-
-        &:focus-visible {
-          outline: var(--focus-ring-width) solid var(--color-focus-ring);
-          outline-offset: var(--space-2xs);
-        }
       }
     }
   }

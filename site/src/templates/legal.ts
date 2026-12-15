@@ -34,13 +34,34 @@ const legalBody = (doc: LegalDocument): string =>
     }),
   );
 
-const toc = (items: string[]): string => `<aside class="legal-toc">
+const toc = (ctx: RenderContext, items: string[]): string => {
+  const c = ctx.content;
+  const labels: Record<(typeof LEGAL_KINDS)[number], string> = {
+    privacy: c.footer.privacy,
+    terms: c.footer.terms,
+    tokushoho: c.footer.tokushoho,
+  };
+  const folders = LEGAL_KINDS.map((kind) => {
+    const current = ctx.kind === kind;
+    const children = current
+      ? `<ol class="legal-tree__children" role="list">
+          ${items.map((item, index) => `<li><a href="#section-${index + 1}"><span class="legal-tree__file" aria-hidden="true"></span>${h(item)}</a></li>`).join('\n          ')}
+        </ol>`
+      : '';
+    return `<li class="legal-tree__folder${current ? ' is-open' : ''}">
+        <a href="${pagePath(c.lang, kind)}"${current ? ' aria-current="page"' : ''}><span class="legal-tree__chevron" aria-hidden="true"></span><span class="legal-tree__folder-icon" aria-hidden="true"></span>${h(labels[kind])}</a>
+        ${children}
+      </li>`;
+  }).join('\n        ');
+  return `<aside class="legal-toc">
     <nav aria-label="Contents">
-      <ol role="list">
-        ${items.map((item, index) => `<li><a href="#section-${index + 1}">${h(item)}</a></li>`).join('\n        ')}
-      </ol>
+      <p class="legal-tree__root">MIVORK</p>
+      <ul class="legal-tree" role="list">
+        ${folders}
+      </ul>
     </nav>
   </aside>`;
+};
 
 export const renderLegal = (ctx: RenderContext): string => {
   const c = ctx.content;
@@ -59,7 +80,6 @@ export const renderLegal = (ctx: RenderContext): string => {
   <div class="legal-shell">
     ${legalNav(ctx)}
     <div class="legal-layout">
-      ${toc(tocItems)}
       <article class="legal">
         <header class="legal__header">
           <p class="legal__eyebrow">Mivork</p>
@@ -72,6 +92,7 @@ export const renderLegal = (ctx: RenderContext): string => {
           <a class="legal__back" href="${pagePath(c.lang, 'home')}">${h(c.ui.backHome)}</a>
         </footer>
       </article>
+      ${toc(ctx, tocItems)}
     </div>
   </div>
 </main>`;
