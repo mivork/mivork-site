@@ -466,7 +466,7 @@
 
   @media (width < 48rem) {
     .main--legal {
-      padding: var(--size-header) 0 var(--space-3xl);
+      padding: calc(var(--size-header) + 2.75rem) 0 var(--space-3xl);
     }
 
     .legal-layout {
@@ -474,6 +474,10 @@
     }
 
     .legal-toc {
+      position: fixed;
+      inset-block-start: var(--size-header);
+      inset-inline: 0;
+      z-index: 45;
       border-inline: 0;
       border-block-start: 0;
     }
