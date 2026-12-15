@@ -297,10 +297,11 @@ const contact = (ctx: RenderContext): string => {
         </div>
         </form>
         <div class="contact-success" tabindex="-1" hidden data-success>
-          <h3 class="contact-success__title">${h(c.successHeading)}</h3>
-          <p>${h(c.successText)}</p>
-          <p class="contact-success__id" hidden data-success-id-wrap>${h(c.successId)}: <strong data-success-id></strong></p>
-          <p>${h(c.replyNote)}</p>
+          <h3 class="contact-success__title"><svg class="contact-success__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 2.5 2.5L16 9.5"/></svg>${h(c.successHeading)}</h3>
+          <p class="contact-success__text">${h(c.successText)}</p>
+          <p class="contact-success__id" hidden data-success-id-wrap><span>${h(c.successId)}</span><strong data-success-id></strong></p>
+          <p class="contact-success__note">${h(c.replyNote)}</p>
+          <p class="contact-success__back"><a class="button button--secondary" href="#top">${h(ctx.content.ui.backHome)}</a></p>
         </div>
       </div>
     </div>
