@@ -7,20 +7,6 @@ const formatDate = (iso: string, lang: string): string =>
 
 const LEGAL_KINDS = ['privacy', 'terms', 'tokushoho'] as const;
 
-const legalNav = (ctx: RenderContext): string => {
-  const c = ctx.content;
-  const labels: Record<(typeof LEGAL_KINDS)[number], string> = {
-    privacy: c.footer.privacy,
-    terms: c.footer.terms,
-    tokushoho: c.footer.tokushoho,
-  };
-  return `<nav class="legal-nav" aria-label="Legal">
-    <ul role="list">
-      ${LEGAL_KINDS.map((kind) => `<li><a href="${pagePath(c.lang, kind)}"${ctx.kind === kind ? ' aria-current="page"' : ''}>${h(labels[kind])}</a></li>`).join('\n      ')}
-    </ul>
-  </nav>`;
-};
-
 const legalBody = (doc: LegalDocument): string =>
   join(
     doc.sections.map((section, index) => {
@@ -60,7 +46,7 @@ const toc = (ctx: RenderContext, items: string[]): string => {
       <span class="legal-tree-toggle__chevron" aria-hidden="true"></span>
     </button>
     <nav aria-label="Contents">
-      <p class="legal-tree__root">MIVORK</p>
+      <p class="legal-tree__root">EXPLORER</p><p class="legal-tree__workspace">MIVORK</p>
       <ul class="legal-tree" role="list">
         ${folders}
       </ul>
@@ -83,11 +69,10 @@ export const renderLegal = (ctx: RenderContext): string => {
 
   const main = `<main class="main main--legal" id="main" tabindex="-1">
   <div class="legal-shell">
-    ${legalNav(ctx)}
     <div class="legal-layout">
       <article class="legal">
         <header class="legal__header">
-          <p class="legal__eyebrow">Mivork</p>
+          <p class="legal__eyebrow">Mivork / legal / ${kind}</p>
           <h1 class="legal__title">${h(doc.title)}</h1>
           <p class="legal__intro">${h(doc.intro)}</p>
           <p class="legal__date">${h(c.legal.updatedLabel)}: <time datetime="${ctx.config.lastUpdated}">${formatDate(ctx.config.lastUpdated, c.lang)}</time></p>

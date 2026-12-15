@@ -13,7 +13,7 @@
   }
 
   .legal-shell {
-    max-inline-size: 72rem;
+    max-inline-size: 80rem;
     margin-inline: auto;
   }
 
@@ -126,11 +126,19 @@
 
     &__root {
       margin: 0;
-      padding: var(--space-s) var(--space-m) var(--space-xs);
+      padding: var(--space-m) var(--space-m) var(--space-xs);
       color: var(--color-text-secondary);
       font-size: 0.6875rem;
       font-weight: var(--font-weight-bold);
       letter-spacing: 0.14em;
+    }
+
+    &__workspace {
+      margin: 0;
+      padding: var(--space-xs) var(--space-m);
+      color: var(--color-text-primary);
+      font-weight: var(--font-weight-bold);
+      letter-spacing: 0.08em;
     }
 
     &__folder > a,
@@ -229,7 +237,7 @@
 
   .legal {
     min-inline-size: 0;
-    padding: clamp(var(--space-l), 5vw, var(--space-3xl));
+    padding: clamp(var(--space-l), 4vw, var(--space-2xl));
     border: var(--border-width-thin) solid var(--color-border-default);
     background-color: var(--color-bg-raised);
     box-shadow: none;
@@ -239,7 +247,7 @@
     &__header {
       display: grid;
       gap: var(--space-s);
-      margin-block-end: var(--space-2xl);
+      margin-block-end: var(--space-xl);
       padding-block-end: var(--space-l);
       border-block-end: 2px solid var(--color-brand-orange, #b85b22);
     }
@@ -405,17 +413,23 @@
   }
 
   @media (width >= 64rem) {
+    .main--legal {
+      padding-inline-end: calc(19rem + var(--space-l));
+    }
+
     .legal-layout {
-      grid-template-columns: minmax(0, 1fr) 17rem;
+      grid-template-columns: minmax(0, 1fr) 19rem;
     }
 
     .legal-toc {
       order: initial;
       position: fixed;
-      inset-block-start: calc(var(--size-header) + var(--space-xl));
-      inset-block-end: var(--space-l);
-      inset-inline-end: max(var(--space-l), calc((100vw - 72rem) / 2));
-      inline-size: 17rem;
+      inset-block-start: var(--size-header);
+      inset-block-end: 0;
+      inset-inline-end: 0;
+      inline-size: 19rem;
+      border-block: 0;
+      border-inline-end: 0;
       overflow-y: auto;
       scrollbar-width: none;
 
